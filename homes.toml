@@ -1,0 +1,19 @@
+# The homes whose calendars this one gathers. A home is added when its calendar is live.
+# slug: a short key (also the filter's word); calendar: its address, ending /; note: one line for its card.
+[[home]]
+slug = "org"
+name = "ORG"
+calendar = "https://octagon-religious-research-group-org.github.io/calendar/"
+note = "ORG's own gatherings and the partner calls it takes part in."
+
+[[home]]
+slug = "pir"
+name = "PIR®"
+calendar = "https://psychedelicsinrecovery.github.io/calendar/"
+note = "Psychedelics in Recovery's meetings: online, hybrid and in person."
+
+[[home]]
+slug = "entheo"
+name = "Entheo Community"
+calendar = "https://entheocommunity.github.io/calendar/"
+note = "Weekly assemblies, ceremonies, teachings, walks and retreats."

@@ -1,0 +1,352 @@
+{
+  "version": "1.0",
+  "generated": "2026-12-17T22:45:09Z",
+  "calendar": {
+    "name": "ORG Calendar",
+    "home": "Octagon Religious-Research Group",
+    "url": "https://octagon-religious-research-group-org.github.io/calendar/",
+    "timezone": "America/New_York",
+    "ics": "https://octagon-religious-research-group-org.github.io/calendar/calendar.ics",
+    "rss": "https://octagon-religious-research-group-org.github.io/calendar/feeds/rss.xml",
+    "json": "https://octagon-religious-research-group-org.github.io/calendar/feeds/events.json",
+    "description": "ORG's ceremonies and meetings, and the calls of the partner communities ORG takes part in, as orgspirituality.org lists them."
+  },
+  "events": [
+    {
+      "uid": "org-partner-simple-presence-silent-meditation",
+      "title": "Simple Presence: Silent Meditation",
+      "summary": "A contemplative prayer community's silent meditation, every day, which ORG lists among its partners. Not entheogenic.",
+      "start": "2026-12-18T07:30:00",
+      "end": "2026-12-18T07:50:00",
+      "all_day": false,
+      "timezone": "America/New_York",
+      "repeat": "FREQ=DAILY",
+      "where": "online",
+      "online": true,
+      "status": "confirmed",
+      "url": "https://octagon-religious-research-group-org.github.io/calendar/e/org-partner-simple-presence-silent-meditation/",
+      "ics": "https://octagon-religious-research-group-org.github.io/calendar/ics/org-partner-simple-presence-silent-meditation.ics",
+      "ticketing_url": null,
+      "next": [
+        {
+          "start": "2026-12-18T12:30:00Z",
+          "end": "2026-12-18T12:50:00Z"
+        },
+        {
+          "start": "2026-12-19T12:30:00Z",
+          "end": "2026-12-19T12:50:00Z"
+        },
+        {
+          "start": "2026-12-20T12:30:00Z",
+          "end": "2026-12-20T12:50:00Z"
+        },
+        {
+          "start": "2026-12-21T12:30:00Z",
+          "end": "2026-12-21T12:50:00Z"
+        },
+        {
+          "start": "2026-12-22T12:30:00Z",
+          "end": "2026-12-22T12:50:00Z"
+        },
+        {
+          "start": "2026-12-23T12:30:00Z",
+          "end": "2026-12-23T12:50:00Z"
+        }
+      ]
+    },
+    {
+      "uid": "org-partner-simple-presence-qigong",
+      "title": "Simple Presence: Qigong Meditation and Exercise",
+      "summary": "Qigong meditation and exercise on Mondays, Wednesdays, Fridays and Saturdays, from a partner ORG lists. Not entheogenic.",
+      "start": "2026-12-18T07:55:00",
+      "end": "2026-12-18T08:20:00",
+      "all_day": false,
+      "timezone": "America/New_York",
+      "repeat": "FREQ=WEEKLY;BYDAY=MO,WE,FR,SA",
+      "where": "online",
+      "online": true,
+      "status": "confirmed",
+      "url": "https://octagon-religious-research-group-org.github.io/calendar/e/org-partner-simple-presence-qigong/",
+      "ics": "https://octagon-religious-research-group-org.github.io/calendar/ics/org-partner-simple-presence-qigong.ics",
+      "ticketing_url": null,
+      "next": [
+        {
+          "start": "2026-12-18T12:55:00Z",
+          "end": "2026-12-18T13:20:00Z"
+        },
+        {
+          "start": "2026-12-19T12:55:00Z",
+          "end": "2026-12-19T13:20:00Z"
+        },
+        {
+          "start": "2026-12-21T12:55:00Z",
+          "end": "2026-12-21T13:20:00Z"
+        },
+        {
+          "start": "2026-12-23T12:55:00Z",
+          "end": "2026-12-23T13:20:00Z"
+        },
+        {
+          "start": "2026-12-25T12:55:00Z",
+          "end": "2026-12-25T13:20:00Z"
+        },
+        {
+          "start": "2026-12-26T12:55:00Z",
+          "end": "2026-12-26T13:20:00Z"
+        }
+      ]
+    },
+    {
+      "uid": "org-partner-psanctuary-service",
+      "title": "Psanctuary (The Mushroom Church) Service",
+      "summary": "A partner's Sunday service by video, as ORG's community page lists it.",
+      "start": "2026-12-20T10:00:00",
+      "end": "2026-12-20T11:30:00",
+      "all_day": false,
+      "timezone": "America/New_York",
+      "repeat": "FREQ=WEEKLY;BYDAY=SU",
+      "where": "online",
+      "online": true,
+      "status": "confirmed",
+      "url": "https://octagon-religious-research-group-org.github.io/calendar/e/org-partner-psanctuary-service/",
+      "ics": "https://octagon-religious-research-group-org.github.io/calendar/ics/org-partner-psanctuary-service.ics",
+      "ticketing_url": null,
+      "next": [
+        {
+          "start": "2026-12-20T15:00:00Z",
+          "end": "2026-12-20T16:30:00Z"
+        },
+        {
+          "start": "2026-12-27T15:00:00Z",
+          "end": "2026-12-27T16:30:00Z"
+        },
+        {
+          "start": "2027-01-03T15:00:00Z",
+          "end": "2027-01-03T16:30:00Z"
+        },
+        {
+          "start": "2027-01-10T15:00:00Z",
+          "end": "2027-01-10T16:30:00Z"
+        },
+        {
+          "start": "2027-01-17T15:00:00Z",
+          "end": "2027-01-17T16:30:00Z"
+        },
+        {
+          "start": "2027-01-24T15:00:00Z",
+          "end": "2027-01-24T16:30:00Z"
+        }
+      ]
+    },
+    {
+      "uid": "org-partner-entheo-weekly-assembly",
+      "title": "Weekly Assembly with Entheo Community",
+      "summary": "A partner's weekly video call that ORG lists on its community page, on Wednesdays.",
+      "start": "2026-12-23T10:30:00",
+      "end": "2026-12-23T12:00:00",
+      "all_day": false,
+      "timezone": "America/New_York",
+      "repeat": "FREQ=WEEKLY;BYDAY=WE",
+      "where": "online",
+      "online": true,
+      "status": "confirmed",
+      "url": "https://octagon-religious-research-group-org.github.io/calendar/e/org-partner-entheo-weekly-assembly/",
+      "ics": "https://octagon-religious-research-group-org.github.io/calendar/ics/org-partner-entheo-weekly-assembly.ics",
+      "ticketing_url": null,
+      "next": [
+        {
+          "start": "2026-12-23T15:30:00Z",
+          "end": "2026-12-23T17:00:00Z"
+        },
+        {
+          "start": "2026-12-30T15:30:00Z",
+          "end": "2026-12-30T17:00:00Z"
+        },
+        {
+          "start": "2027-01-06T15:30:00Z",
+          "end": "2027-01-06T17:00:00Z"
+        },
+        {
+          "start": "2027-01-13T15:30:00Z",
+          "end": "2027-01-13T17:00:00Z"
+        },
+        {
+          "start": "2027-01-20T15:30:00Z",
+          "end": "2027-01-20T17:00:00Z"
+        },
+        {
+          "start": "2027-01-27T15:30:00Z",
+          "end": "2027-01-27T17:00:00Z"
+        }
+      ]
+    },
+    {
+      "uid": "org-partner-sacred-synthesis-ceremony",
+      "title": "The Sacred Synthesis Low-5 Light Wand Ceremony",
+      "summary": "A partner's ceremony on the last Sunday of each month, an hour of sober meditation and then an hour of the ceremony itself.",
+      "start": "2026-12-27T10:00:00",
+      "end": "2026-12-27T12:00:00",
+      "all_day": false,
+      "timezone": "America/New_York",
+      "repeat": "FREQ=MONTHLY;BYDAY=-1SU",
+      "where": "online",
+      "online": true,
+      "status": "confirmed",
+      "url": "https://octagon-religious-research-group-org.github.io/calendar/e/org-partner-sacred-synthesis-ceremony/",
+      "ics": "https://octagon-religious-research-group-org.github.io/calendar/ics/org-partner-sacred-synthesis-ceremony.ics",
+      "ticketing_url": null,
+      "next": [
+        {
+          "start": "2026-12-27T15:00:00Z",
+          "end": "2026-12-27T17:00:00Z"
+        },
+        {
+          "start": "2027-01-31T15:00:00Z",
+          "end": "2027-01-31T17:00:00Z"
+        },
+        {
+          "start": "2027-02-28T15:00:00Z",
+          "end": "2027-02-28T17:00:00Z"
+        },
+        {
+          "start": "2027-03-28T14:00:00Z",
+          "end": "2027-03-28T16:00:00Z"
+        },
+        {
+          "start": "2027-04-25T14:00:00Z",
+          "end": "2027-04-25T16:00:00Z"
+        },
+        {
+          "start": "2027-05-30T14:00:00Z",
+          "end": "2027-05-30T16:00:00Z"
+        }
+      ]
+    },
+    {
+      "uid": "org-org-s-monthly-meditation-dmt-vapor-ceremony-8c9307",
+      "title": "ORG’s Monthly Meditation (DMT Vapor) Ceremony",
+      "summary": "One of ORG's gatherings. How to join is on its Community page.",
+      "start": "2027-01-03T20:50:00",
+      "end": "2027-01-03T22:00:00",
+      "all_day": false,
+      "timezone": "America/New_York",
+      "repeat": "FREQ=MONTHLY;BYDAY=1SU",
+      "where": "Online or in person: see the Community page",
+      "online": false,
+      "status": "confirmed",
+      "url": "https://octagon-religious-research-group-org.github.io/calendar/e/org-org-s-monthly-meditation-dmt-vapor-ceremony-8c9307/",
+      "ics": "https://octagon-religious-research-group-org.github.io/calendar/ics/org-org-s-monthly-meditation-dmt-vapor-ceremony-8c9307.ics",
+      "ticketing_url": null,
+      "next": [
+        {
+          "start": "2027-01-04T01:50:00Z",
+          "end": "2027-01-04T03:00:00Z"
+        },
+        {
+          "start": "2027-02-08T01:50:00Z",
+          "end": "2027-02-08T03:00:00Z"
+        },
+        {
+          "start": "2027-03-08T01:50:00Z",
+          "end": "2027-03-08T03:00:00Z"
+        },
+        {
+          "start": "2027-04-05T00:50:00Z",
+          "end": "2027-04-05T02:00:00Z"
+        },
+        {
+          "start": "2027-05-03T00:50:00Z",
+          "end": "2027-05-03T02:00:00Z"
+        },
+        {
+          "start": "2027-06-07T00:50:00Z",
+          "end": "2027-06-07T02:00:00Z"
+        }
+      ]
+    },
+    {
+      "uid": "org-org-s-qigong-meditation-low-to-no-dose-entheogen-a34069",
+      "title": "ORG's Qigong Meditation (Low-to-no Dose, Entheogen Ceremony)",
+      "summary": "One of ORG's gatherings. How to join is on its Community page.",
+      "start": "2026-11-15T20:50:00",
+      "end": "2026-11-15T21:30:00",
+      "all_day": false,
+      "timezone": "America/New_York",
+      "repeat": "FREQ=MONTHLY;BYDAY=2SU",
+      "where": "online",
+      "online": true,
+      "status": "confirmed",
+      "url": "https://octagon-religious-research-group-org.github.io/calendar/e/org-org-s-qigong-meditation-low-to-no-dose-entheogen-a34069/",
+      "ics": "https://octagon-religious-research-group-org.github.io/calendar/ics/org-org-s-qigong-meditation-low-to-no-dose-entheogen-a34069.ics",
+      "ticketing_url": null,
+      "next": [
+        {
+          "start": "2027-01-11T01:50:00Z",
+          "end": "2027-01-11T02:30:00Z"
+        },
+        {
+          "start": "2027-02-15T01:50:00Z",
+          "end": "2027-02-15T02:30:00Z"
+        },
+        {
+          "start": "2027-03-15T00:50:00Z",
+          "end": "2027-03-15T01:30:00Z"
+        },
+        {
+          "start": "2027-04-12T00:50:00Z",
+          "end": "2027-04-12T01:30:00Z"
+        },
+        {
+          "start": "2027-05-10T00:50:00Z",
+          "end": "2027-05-10T01:30:00Z"
+        },
+        {
+          "start": "2027-06-14T00:50:00Z",
+          "end": "2027-06-14T01:30:00Z"
+        }
+      ]
+    },
+    {
+      "uid": "org-org-s-felony-fellowship-43f758",
+      "title": "ORG's Felony Fellowship",
+      "summary": "One of ORG's gatherings. How to join is on its Community page.",
+      "start": "2026-12-15T21:00:00",
+      "end": "2026-12-15T22:00:00",
+      "all_day": false,
+      "timezone": "America/New_York",
+      "repeat": "FREQ=MONTHLY;BYDAY=3TU;WKST=SU",
+      "where": "Online or in person: see the Community page",
+      "online": false,
+      "status": "confirmed",
+      "url": "https://octagon-religious-research-group-org.github.io/calendar/e/org-org-s-felony-fellowship-43f758/",
+      "ics": "https://octagon-religious-research-group-org.github.io/calendar/ics/org-org-s-felony-fellowship-43f758.ics",
+      "ticketing_url": null,
+      "next": [
+        {
+          "start": "2027-01-20T02:00:00Z",
+          "end": "2027-01-20T03:00:00Z"
+        },
+        {
+          "start": "2027-02-17T02:00:00Z",
+          "end": "2027-02-17T03:00:00Z"
+        },
+        {
+          "start": "2027-03-17T01:00:00Z",
+          "end": "2027-03-17T02:00:00Z"
+        },
+        {
+          "start": "2027-04-21T01:00:00Z",
+          "end": "2027-04-21T02:00:00Z"
+        },
+        {
+          "start": "2027-05-19T01:00:00Z",
+          "end": "2027-05-19T02:00:00Z"
+        },
+        {
+          "start": "2027-06-16T01:00:00Z",
+          "end": "2027-06-16T02:00:00Z"
+        }
+      ]
+    }
+  ]
+}

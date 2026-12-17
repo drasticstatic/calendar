@@ -1,0 +1,48 @@
+# Gather every home's published calendar feed, build the one page, check it, and publish it to GitHub Pages.
+# A home whose feed cannot be read is shown from the copy kept in feeds/<slug>/events.json.
+name: publish
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+  schedule:
+    - cron: "23 10 * * *"   # every morning: the homes' new gatherings, and the dates moving on
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Test
+        run: python3 -I -m unittest discover -s tests -v
+      - name: Build from the homes' feeds
+        run: python3 -I tools/combine.py build
+      - name: No outside request, no join details
+        run: python3 -I tests/check_built.py dist
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

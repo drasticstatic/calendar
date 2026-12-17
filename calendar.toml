@@ -1,0 +1,31 @@
+# Every home's calendar, in one view (drasticstatic/calendar). README.md says what each line does.
+[calendar]
+name = "Every home's calendar"
+home = "drasticstatic"
+description = "What's on across the homes drasticstatic looks after: each home's public gatherings, marked with its home, linking straight to that home's own calendar."
+base_url = "https://drasticstatic.github.io/calendar/"
+default_timezone = "America/New_York"
+id_domain = "drasticstatic.github.io"
+storage_prefix = "drasticstatic-calendar-"
+language = "en"
+theme_key = ""
+join_note = "Each gathering belongs to its home: its page, and how to join, are on that home's own calendar."
+
+[site]
+mode = "own"
+short_name = "Every home's calendar"
+
+[window]
+past_days = 7
+future_days = 400
+
+[privacy]
+forbid = []
+
+[[links]]
+label = "drasticstatic on GitHub"
+href = "https://github.com/drasticstatic"
+
+[[links]]
+label = "The calendar template"
+href = "https://github.com/drasticstatic/calendar-template"

@@ -1,0 +1,218 @@
+{
+  "version": "1.0",
+  "generated": "2026-12-17T18:27:31Z",
+  "calendar": {
+    "name": "Entheo Community Calendar",
+    "home": "Entheo Community",
+    "url": "https://entheocommunity.github.io/calendar/",
+    "timezone": "America/New_York",
+    "ics": "https://entheocommunity.github.io/calendar/calendar.ics",
+    "rss": "https://entheocommunity.github.io/calendar/feeds/rss.xml",
+    "json": "https://entheocommunity.github.io/calendar/feeds/events.json",
+    "description": "Entheo Community's gatherings: weekly assemblies, ceremonies, teachings, walks and retreats, as its own events page lists them."
+  },
+  "events": [
+    {
+      "uid": "entheo-sunday-gathering-dd6288",
+      "title": "Sunday Gathering",
+      "summary": "Share insights and explore the Mystery together",
+      "start": "2026-12-20T10:30:00",
+      "end": "2026-12-20T12:00:00",
+      "all_day": false,
+      "timezone": "America/New_York",
+      "repeat": null,
+      "where": "online",
+      "online": true,
+      "status": "confirmed",
+      "url": "https://entheocommunity.github.io/calendar/e/entheo-sunday-gathering-dd6288/",
+      "ics": "https://entheocommunity.github.io/calendar/ics/entheo-sunday-gathering-dd6288.ics",
+      "ticketing_url": "https://www.zeffy.com/en-US/ticketing/sunday-gathering",
+      "next": [
+        {
+          "start": "2026-12-20T15:30:00Z",
+          "end": "2026-12-20T17:00:00Z"
+        }
+      ]
+    },
+    {
+      "uid": "entheo-entheo-community-weekly-assembly-48e776",
+      "title": "Entheo Community Weekly Assembly",
+      "summary": "Connect with the community face-to-face",
+      "start": "2026-12-23T10:30:00",
+      "end": "2026-12-23T12:00:00",
+      "all_day": false,
+      "timezone": "America/New_York",
+      "repeat": null,
+      "where": "online",
+      "online": true,
+      "status": "confirmed",
+      "url": "https://entheocommunity.github.io/calendar/e/entheo-entheo-community-weekly-assembly-48e776/",
+      "ics": "https://entheocommunity.github.io/calendar/ics/entheo-entheo-community-weekly-assembly-48e776.ics",
+      "ticketing_url": "https://www.zeffy.com/en-US/ticketing/weekly-assembly",
+      "next": [
+        {
+          "start": "2026-12-23T15:30:00Z",
+          "end": "2026-12-23T17:00:00Z"
+        }
+      ]
+    },
+    {
+      "uid": "entheo-wednesday-night-gathering-931110",
+      "title": "Wednesday Night Gathering",
+      "summary": "A gathering of the Atlant psychedelic community.",
+      "start": "2026-03-11T19:30:00",
+      "end": "2026-03-11T22:00:00",
+      "all_day": false,
+      "timezone": "America/New_York",
+      "repeat": "FREQ=WEEKLY;UNTIL=20261231T045959Z",
+      "where": "Atlanta, GA",
+      "online": false,
+      "status": "confirmed",
+      "url": "https://entheocommunity.github.io/calendar/e/entheo-wednesday-night-gathering-931110/",
+      "ics": "https://entheocommunity.github.io/calendar/ics/entheo-wednesday-night-gathering-931110.ics",
+      "ticketing_url": null,
+      "next": [
+        {
+          "start": "2026-12-24T00:30:00Z",
+          "end": "2026-12-24T03:00:00Z"
+        },
+        {
+          "start": "2026-12-31T00:30:00Z",
+          "end": "2026-12-31T03:00:00Z"
+        }
+      ]
+    },
+    {
+      "uid": "entheo-sunday-sanctuary-nature-walk-constitution-lakes-e3f64b",
+      "title": "Sunday Sanctuary Nature Walk: Constitution Lakes & Doll's Head Trail",
+      "summary": "Enjoy a walk in nature with friends",
+      "start": "2027-01-03T14:30:00",
+      "end": "2027-01-03T17:30:00",
+      "all_day": false,
+      "timezone": "America/New_York",
+      "repeat": null,
+      "where": "Atlanta, GA",
+      "online": false,
+      "status": "confirmed",
+      "url": "https://entheocommunity.github.io/calendar/e/entheo-sunday-sanctuary-nature-walk-constitution-lakes-e3f64b/",
+      "ics": "https://entheocommunity.github.io/calendar/ics/entheo-sunday-sanctuary-nature-walk-constitution-lakes-e3f64b.ics",
+      "ticketing_url": "https://www.zeffy.com/en-US/ticketing/sunday-sanctuary-nature-walk",
+      "next": [
+        {
+          "start": "2027-01-03T19:30:00Z",
+          "end": "2027-01-03T22:30:00Z"
+        }
+      ]
+    },
+    {
+      "uid": "entheo-entheogenic-vapor-meditation-ceremony-ca0d8f",
+      "title": "Entheogenic Vapor Meditation (Ceremony)",
+      "summary": "An online meditation ceremony with entheogens.",
+      "start": "2027-01-03T20:45:00",
+      "end": "2027-01-03T22:30:00",
+      "all_day": false,
+      "timezone": "America/New_York",
+      "repeat": null,
+      "where": "online",
+      "online": true,
+      "status": "confirmed",
+      "url": "https://entheocommunity.github.io/calendar/e/entheo-entheogenic-vapor-meditation-ceremony-ca0d8f/",
+      "ics": "https://entheocommunity.github.io/calendar/ics/entheo-entheogenic-vapor-meditation-ceremony-ca0d8f.ics",
+      "ticketing_url": null,
+      "next": [
+        {
+          "start": "2027-01-04T01:45:00Z",
+          "end": "2027-01-04T03:30:00Z"
+        }
+      ]
+    },
+    {
+      "uid": "entheo-art-as-a-journey-experiencing-film-through-a-psy-137b15",
+      "title": "Art as a Journey: Experiencing Film Through a Psychedelic Lens",
+      "summary": "What if the way we approach a psychedelic journey could also transform the way we experience art?",
+      "start": "2027-01-14T19:00:00",
+      "end": "2027-01-14T20:30:00",
+      "all_day": false,
+      "timezone": "America/New_York",
+      "repeat": null,
+      "where": "online",
+      "online": true,
+      "status": "confirmed",
+      "url": "https://entheocommunity.github.io/calendar/e/entheo-art-as-a-journey-experiencing-film-through-a-psy-137b15/",
+      "ics": "https://entheocommunity.github.io/calendar/ics/entheo-art-as-a-journey-experiencing-film-through-a-psy-137b15.ics",
+      "ticketing_url": "https://www.zeffy.com/en-US/ticketing/monthly-teachings",
+      "next": [
+        {
+          "start": "2027-01-15T00:00:00Z",
+          "end": "2027-01-15T01:30:00Z"
+        }
+      ]
+    },
+    {
+      "uid": "entheo-seeking-safe-and-sustainable-psychedelic-communi-c524d3",
+      "title": "Seeking Safe and Sustainable Psychedelic Community",
+      "summary": "Security, transparency, and legal defensibility in community-based psychedelic experiences",
+      "start": "2027-01-14T19:30:00",
+      "end": "2027-01-14T20:30:00",
+      "all_day": false,
+      "timezone": "America/New_York",
+      "repeat": null,
+      "where": "online",
+      "online": true,
+      "status": "confirmed",
+      "url": "https://entheocommunity.github.io/calendar/e/entheo-seeking-safe-and-sustainable-psychedelic-communi-c524d3/",
+      "ics": "https://entheocommunity.github.io/calendar/ics/entheo-seeking-safe-and-sustainable-psychedelic-communi-c524d3.ics",
+      "ticketing_url": "https://www.zeffy.com/en-US/ticketing/monthly-teachings",
+      "next": [
+        {
+          "start": "2027-01-15T00:30:00Z",
+          "end": "2027-01-15T01:30:00Z"
+        }
+      ]
+    },
+    {
+      "uid": "entheo-entheo-winter-gathering-2027-st-augustine-22a009",
+      "title": "Entheo Winter Gathering 2027: St. Augustine",
+      "summary": "Join us for a peer-led journey weekend near the beach",
+      "start": "2027-02-25T16:00:00",
+      "end": "2027-02-28T13:00:00",
+      "all_day": false,
+      "timezone": "America/New_York",
+      "repeat": null,
+      "where": "St Augustine, FL",
+      "online": false,
+      "status": "confirmed",
+      "url": "https://entheocommunity.github.io/calendar/e/entheo-entheo-winter-gathering-2027-st-augustine-22a009/",
+      "ics": "https://entheocommunity.github.io/calendar/ics/entheo-entheo-winter-gathering-2027-st-augustine-22a009.ics",
+      "ticketing_url": "https://www.zeffy.com/en-US/ticketing/sacrament-minister-gathering-st-augustine-fl",
+      "next": [
+        {
+          "start": "2027-02-25T21:00:00Z",
+          "end": "2027-02-28T18:00:00Z"
+        }
+      ]
+    },
+    {
+      "uid": "entheo-fireflies-in-the-smokies-11da5d",
+      "title": "Fireflies in the Smokies",
+      "summary": "Witness a spectacular natural phenomenon",
+      "start": "2027-05-31T17:00:00",
+      "end": "2027-06-03T14:44:00",
+      "all_day": false,
+      "timezone": "America/New_York",
+      "repeat": null,
+      "where": "Gatlinburg, TN",
+      "online": false,
+      "status": "confirmed",
+      "url": "https://entheocommunity.github.io/calendar/e/entheo-fireflies-in-the-smokies-11da5d/",
+      "ics": "https://entheocommunity.github.io/calendar/ics/entheo-fireflies-in-the-smokies-11da5d.ics",
+      "ticketing_url": null,
+      "next": [
+        {
+          "start": "2027-05-31T21:00:00Z",
+          "end": "2027-06-03T18:44:00Z"
+        }
+      ]
+    }
+  ]
+}
