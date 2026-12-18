@@ -19,7 +19,6 @@ for dp, _, fs in os.walk(out):
             for tag in re.findall(r"<link [^>]+>", t):
                 if re.search(r'rel="(stylesheet|icon|preload|preconnect)"', tag) and re.search(r'href="(https?:)?//', tag):
                     probs.append(f"{f}: loads a stylesheet or icon from another address")
-        t = re.sub(r"<svg\b.*?</svg>", " ", t, flags=re.S)
         t = re.sub(r"\d{4}-\d{2}-\d{2}(T\d{2}:\d{2}(:\d{2})?Z?)?|\d{8}(T\d{6}Z?)?|\b\d{12,13}\b", " ", t)
         for pat, what in calgen.DEFAULT_FORBID:
             if re.search(pat, t):
