@@ -15,6 +15,9 @@ join_note = "Each gathering belongs to its home: its page, and how to join, are 
 mode = "own"
 short_name = "Every home's calendar"
 
+[words]
+find_hint = "A word from a title, place, description or home"
+
 [window]
 past_days = 7
 future_days = 400

@@ -174,6 +174,7 @@ def build(out: str, offline: bool, today: dt.date | None) -> int:
 <button type="button" class="cal-chip" aria-pressed="false" data-view="month">{ESC(words['month'])}</button>
 </div>
 </div>
+{page.find_block(words)}
 <div class="cal-tags" role="group" aria-label="Show only" hidden>
 <button type="button" class="cal-chip" aria-pressed="true" data-tag="">{ESC(words['all'])}</button>{chips}
 </div>
