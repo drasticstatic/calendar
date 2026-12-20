@@ -147,7 +147,7 @@ def words_of(cfg: dict) -> dict:
         "more": "More, and how to join", "subscribe": "Add this calendar to yours", "upcoming": "Upcoming", "month": "Month",
         "all": "All", "back": "All events", "whats_on": "What's on", "show_more": "Show two more weeks",
         "google": "Add to Google Calendar", "nothing": "Nothing in these days.", "neighbours": "Neighbouring calendars",
-        "find": "Find a gathering", "find_hint": "A word from a title, place, tag or description", "clear": "Clear",
+        "find": "Find a gathering", "find_hint": "Title, place or tag", "clear": "Clear",
     }
     w.update(cfg["words"])
     return w

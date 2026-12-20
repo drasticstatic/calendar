@@ -55,7 +55,7 @@ class Combine(unittest.TestCase):
             combine.build(d, offline=True, today=dt.date(2026, 12, 17))
             page = open(os.path.join(d, "index.html"), encoding="utf-8").read()
         self.assertIn('<div class="cal-find" role="search" hidden>', page)
-        self.assertIn("A word from a title, place, description or home", page)
+        self.assertIn("Title, place or home", page)
         self.assertLess(page.index('class="cal-find"'), page.index('id="cal-list"'))
 
     def test_google_link_keeps_the_rule_and_zone(self):

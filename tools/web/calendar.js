@@ -247,7 +247,7 @@
     say("");
     var n = 0;
     data.events.forEach(function (e) { if (upcoming[e.uid] && tagOk(e) && wanted(e)) n++; });
-    var text = n + " of " + total + (total === 1 ? " gathering" : " gatherings") + " match \u201c" + state.q + "\u201d" +
+    var text = n + " of " + total + (total === 1 ? " gathering" : " gatherings") + (n === 1 ? " matches" : " match") + " \u201c" + state.q + "\u201d" +
       (state.tag ? " under " + tagLabel() : "") + (n ? ": " + dates + (dates === 1 ? " date " : " dates ") + span : "") + ".";
     findTimer = setTimeout(function () { findCount.textContent = text; }, 250);
     return true;

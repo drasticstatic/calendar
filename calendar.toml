@@ -16,7 +16,7 @@ mode = "own"
 short_name = "Every home's calendar"
 
 [words]
-find_hint = "A word from a title, place, description or home"
+find_hint = "Title, place or home"
 
 [window]
 past_days = 7
