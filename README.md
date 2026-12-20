@@ -6,7 +6,7 @@
 linking straight to that home's own calendar.*
 
 [![Calendar](https://img.shields.io/badge/Calendar-every_home-800020?style=for-the-badge)](https://drasticstatic.github.io/calendar/)
-![Changed](https://img.shields.io/badge/Changed-2026--12--17-5c1a2b?style=flat-square)
+![Changed](https://img.shields.io/badge/Changed-2026--12--20-5c1a2b?style=flat-square)
 ![Needs](https://img.shields.io/badge/Needs-Python_3.11+_only-1a1a2e?style=flat-square)
 
 **You are here:** drasticstatic › `calendar` · public · live at <https://drasticstatic.github.io/calendar/>
@@ -15,8 +15,13 @@ linking straight to that home's own calendar.*
 
 ## TL;DR
 
-1. **One page for every home's gatherings.** ORG, PIR® and Entheo Community today; each home joins when its own
-   calendar opens. Filter by home, see the list or the month, times in your own zone.
+1. **One page for every home's gatherings.** ORG, PIR®, Entheo Community and Psanctuary today; each home joins when
+   its own calendar opens. Each home has its own tab, there is a search field at the top ("Find a gathering": every
+   word typed must be in a gathering's title, description, place or home), and the list or the month shows times in
+   your own zone.
+   **Psanctuary's tab** shows Psanctuary's own calendar (nothing published there yet) and the gatherings other homes
+   list for Psanctuary, such as the Sunday service on ORG's calendar, still marked with the home that lists them
+   (`also_when_titled` in `homes.toml`). Psanctuary Church's own calendar is not gathered here yet.
 2. **Each home keeps its own calendar.** This page only gathers their published `feeds/events.json`; every
    gathering links to its home's page, and every card to the home's calendar, where "Add this calendar to yours"
    starts with Google Calendar.
@@ -30,7 +35,7 @@ linking straight to that home's own calendar.*
 
 | Path | What |
 | --- | --- |
-| `homes.toml` | the homes, each with its calendar's address and one line for its card |
+| `homes.toml` | the homes, each with its calendar's address, one line for its card and, if it wants them, the words that file other homes' gatherings under its tab too (`also_when_titled`) |
 | `tools/combine.py` | `build` (the page, into `dist/`) and `refresh` (the kept copies) |
 | `feeds/<home>/events.json` | the last copy of each home's feed, used when the home cannot be read |
 | `tools/calgen.py`, `tools/page.py`, `tools/web/` | the calendar template's own generator pieces, stylesheet and script |

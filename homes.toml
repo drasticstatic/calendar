@@ -1,5 +1,7 @@
 # The homes whose calendars this one gathers. A home is added when its calendar is live.
 # slug: a short key (also the filter's word); calendar: its address, ending /; note: one line for its card.
+# also_when_titled (optional): words that file another home's gathering under this home's tab too, when its title
+# holds one of them; the gathering stays the listing home's and is marked with that home's name.
 [[home]]
 slug = "org"
 name = "ORG"
@@ -17,3 +19,10 @@ slug = "entheo"
 name = "Entheo Community"
 calendar = "https://entheocommunity.github.io/calendar/"
 note = "Weekly assemblies, ceremonies, teachings, walks and retreats."
+
+[[home]]
+slug = "psanctuary"
+name = "Psanctuary"
+calendar = "https://psanctuary.github.io/calendar/"
+note = "Psanctuary's own calendar. Its tab here also shows the gatherings other homes list for Psanctuary, each marked with the home that lists it."
+also_when_titled = ["Psanctuary"]

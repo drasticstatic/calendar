@@ -1,0 +1,15 @@
+{
+  "version": "1.0",
+  "generated": "2026-12-18T14:45:54Z",
+  "calendar": {
+    "name": "Psanctuary Calendar",
+    "home": "Psanctuary",
+    "url": "https://psanctuary.github.io/calendar/",
+    "timezone": "America/New_York",
+    "ics": "https://psanctuary.github.io/calendar/calendar.ics",
+    "rss": "https://psanctuary.github.io/calendar/feeds/rss.xml",
+    "json": "https://psanctuary.github.io/calendar/feeds/events.json",
+    "description": "Psanctuary on GitHub keeps this calendar: anything its own pages publish is listed here, in your own time zone, ready for Google Calendar or any other app."
+  },
+  "events": []
+}
