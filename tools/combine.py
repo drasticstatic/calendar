@@ -42,6 +42,9 @@ def homes() -> list[dict]:
             raise SystemExit("homes.toml: each [[home]] needs a slug, a name and an https:// calendar address")
         if not h["calendar"].endswith("/"):
             h["calendar"] += "/"
+        also = h.get("also_when_titled", [])
+        if not (isinstance(also, list) and all(isinstance(w, str) and w.strip() for w in also)):
+            raise SystemExit("homes.toml: also_when_titled is a list of words, e.g. [\"Psanctuary\"]")
     return hs
 
 
@@ -97,7 +100,8 @@ def build(out: str, offline: bool, today: dt.date | None) -> int:
     if today:
         now = dt.datetime.combine(today, dt.time(12)).replace(tzinfo=UTC)
     events, occ, cards, states = [], [], [], []
-    for h in homes():
+    hs = homes()
+    for h in hs:
         doc, state = read_home(h, offline)
         states.append({"slug": h["slug"], "name": h["name"], "calendar": h["calendar"], "state": state})
         n = 0
@@ -122,6 +126,14 @@ def build(out: str, offline: bool, today: dt.date | None) -> int:
         cards.append(f'<li><a class="cal-neighbour" href="{ESC(h["calendar"])}"><strong>{ESC(h["name"])}</strong>'
                      f'<span>{ESC(h.get("note", ""))}</span><span class="cal-home-state">{ESC(state_line)}</span></a></li>')
     occ.sort(key=lambda o: (o["s"], o["u"]))
+    # A home's tab may also show the gatherings other homes list for it (homes.toml: also_when_titled): the gathering
+    # stays the listing home's, marked with that home's name, and is only filed under both tabs.
+    for h in hs:
+        titled = [w.lower() for w in h.get("also_when_titled", [])]
+        for e in events:
+            if titled and not e["uid"].startswith(h["slug"] + "--") and h["slug"] not in e["tags"] \
+                    and any(w in e["title"].lower() for w in titled):
+                e["tags"].append(h["slug"])
     by = {e["uid"]: e for e in events}
 
     # The list without JavaScript: the next two weeks, by day in New York time, each marked with its home.
@@ -174,6 +186,7 @@ def build(out: str, offline: bool, today: dt.date | None) -> int:
 <button type="button" class="cal-chip" aria-pressed="false" data-view="month">{ESC(words['month'])}</button>
 </div>
 </div>
+{page.find_block(words)}
 <div class="cal-tags" role="group" aria-label="Show only" hidden>
 <button type="button" class="cal-chip" aria-pressed="true" data-tag="">{ESC(words['all'])}</button>{chips}
 </div>
