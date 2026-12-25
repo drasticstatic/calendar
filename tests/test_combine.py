@@ -3,6 +3,7 @@ import contextlib
 import datetime as dt
 import io
 import os
+import shutil
 import sys
 import tempfile
 import unittest
@@ -57,6 +58,29 @@ class Combine(unittest.TestCase):
         self.assertIn('<div class="cal-find" role="search" hidden>', page)
         self.assertIn("Title, place or home", page)
         self.assertLess(page.index('class="cal-find"'), page.index('id="cal-list"'))
+
+    def test_a_private_event_is_refused(self):
+        marks = {
+            "events/x.md": "---\nvisibility: private\n---\n",
+            "drafts/x.md": "---\nuid: private-x\n---\n",
+            "for-members/x.ics": "BEGIN:VCALENDAR\nUID:private-x\nEND:VCALENDAR\n",
+        }
+        saved = combine.ROOT
+        for rel, text in marks.items():
+            with tempfile.TemporaryDirectory() as d, self.subTest(rel=rel):
+                shutil.copy2(os.path.join(ROOT, "calendar.toml"), d)
+                os.makedirs(os.path.join(d, os.path.dirname(rel)))
+                with open(os.path.join(d, rel), "w", encoding="utf-8") as fh:
+                    fh.write(text)
+                combine.ROOT = d
+                try:
+                    with self.assertRaisesRegex(SystemExit, "private"):
+                        combine.build(os.path.join(d, "dist"), offline=True, today=dt.date(2026, 12, 17))
+                finally:
+                    combine.ROOT = saved
+                self.assertFalse(os.path.exists(os.path.join(d, "dist")))
+        with self.assertRaisesRegex(SystemExit, "private lane's event"):
+            combine.refuse_private({"name": "A home"}, {"events": [{"uid": "private-x"}]})
 
     def test_google_link_keeps_the_rule_and_zone(self):
         e = {"all_day": False, "start": "2026-12-23T10:30:00", "end": "2026-12-23T12:00:00", "title": "A gathering",
