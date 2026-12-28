@@ -61,6 +61,13 @@ def snapshot_path(slug: str) -> str:
     return os.path.join(ROOT, "feeds", slug, "events.json")
 
 
+def refuse_private(h: dict, doc: dict | None) -> None:
+    """A home's public feed never holds a private lane's event; if one does, nothing is built or kept."""
+    if any(str(e.get("uid", "")).startswith(calgen.PRIVATE_UID) for e in (doc or {}).get("events", [])):
+        raise SystemExit(f"{h['name']}: its feed holds a private lane's event. Nothing was written. Tell the home's keeper "
+                         "(PRIVATE-LANE.md in calendar-template, \"If something slipped\")")
+
+
 def read_home(h: dict, offline: bool) -> tuple[dict | None, str]:
     """(feed, state): state is "live", "as of <day>" or "unreachable"."""
     if not offline:
@@ -95,6 +102,7 @@ def google_link(e: dict) -> str:
 def build(out: str, offline: bool, today: dt.date | None) -> int:
     cfg = calgen.load_config(ROOT)
     cfg["_root"] = ROOT
+    calgen.private_traces(ROOT, cfg)  # no file here, a kept copy included, bears a private lane's mark
     words = page.words_of(cfg)
     now = dt.datetime.now(UTC).replace(microsecond=0)
     if today:
@@ -103,6 +111,7 @@ def build(out: str, offline: bool, today: dt.date | None) -> int:
     hs = homes()
     for h in hs:
         doc, state = read_home(h, offline)
+        refuse_private(h, doc)
         states.append({"slug": h["slug"], "name": h["name"], "calendar": h["calendar"], "state": state})
         n = 0
         for e in (doc or {}).get("events", []):
@@ -234,6 +243,7 @@ def refresh() -> int:
         except Exception as e:
             print(f"{h['name']}: could not be read ({e.__class__.__name__}); the kept copy stays")
             continue
+        refuse_private(h, doc)
         # Keep only what this page shows: no event's longer text, so a name in a home's own words stays with the home.
         keep = ("uid", "title", "summary", "start", "end", "all_day", "timezone", "repeat", "where", "online", "status",
                 "url", "ics", "ticketing_url", "next")
