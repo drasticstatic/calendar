@@ -73,9 +73,10 @@
 .cal-mark { display: inline-block; flex: none; width: 1.75rem; height: 1.75rem; }
 .cal-mark, .cal-chip[data-home]::after { border: 2px solid var(--home-mark); border-radius: 50%; }
 
-.cal-body .cal-item { grid-template-columns: 10.5rem 1fr; gap: 0; padding: 0; overflow: hidden; }
-.cal-body .cal-when { padding: 0.85rem 0.9rem; gap: 0.3rem; background: var(--home-ground); color: var(--home-ink); }
+.cal-body .cal-item { grid-template-columns: 11.75rem 1fr; gap: 0; padding: 0; overflow: hidden; }
+.cal-body .cal-when { padding: 0.85rem 0.9rem; gap: 0.3rem; box-shadow: inset -1px 0 0 var(--border); background: var(--home-ground); color: var(--home-ink); }
 .cal-body .cal-item .cal-time, .cal-body .cal-item .cal-own { color: var(--home-ink); }
+.cal-body .cal-item .cal-time { font-size: 0.97rem; }
 .cal-body .cal-what { padding: 0.8rem 1rem; min-width: 0; }
 .cal-body .cal-where { color: var(--foreground); }
 .cal-body .cal-meta { display: none; }  /* here a tag is only the home's key, and its name already stands above */
