@@ -1,0 +1,15 @@
+{
+  "version": "1.0",
+  "generated": "2026-12-28T16:41:11Z",
+  "calendar": {
+    "name": "Market Athlete Calendar",
+    "home": "Market Athlete",
+    "url": "https://marketathlete.github.io/calendar/",
+    "timezone": "America/New_York",
+    "ics": "https://marketathlete.github.io/calendar/calendar.ics",
+    "rss": "https://marketathlete.github.io/calendar/feeds/rss.xml",
+    "json": "https://marketathlete.github.io/calendar/feeds/events.json",
+    "description": "Market Athlete on GitHub keeps this calendar: anything its own pages publish is listed here, in your own time zone, ready for Google Calendar or any other app."
+  },
+  "events": []
+}

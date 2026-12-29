@@ -1,0 +1,15 @@
+{
+  "version": "1.0",
+  "generated": "2026-12-28T16:37:22Z",
+  "calendar": {
+    "name": "Find Your Feathers Calendar",
+    "home": "Find Your Feathers",
+    "url": "https://findyourfeathers.github.io/calendar/",
+    "timezone": "America/New_York",
+    "ics": "https://findyourfeathers.github.io/calendar/calendar.ics",
+    "rss": "https://findyourfeathers.github.io/calendar/feeds/rss.xml",
+    "json": "https://findyourfeathers.github.io/calendar/feeds/events.json",
+    "description": "Find Your Feathers on GitHub keeps this calendar: anything its own pages publish is listed here, in your own time zone, ready for Google Calendar or any other app."
+  },
+  "events": []
+}

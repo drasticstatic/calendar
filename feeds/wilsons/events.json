@@ -1,0 +1,15 @@
+{
+  "version": "1.0",
+  "generated": "2026-12-28T16:38:47Z",
+  "calendar": {
+    "name": "Wilson's Lawn Maintenance Calendar",
+    "home": "Wilson's Lawn Maintenance",
+    "url": "https://wilsonslawnmaintenance.github.io/calendar/",
+    "timezone": "America/New_York",
+    "ics": "https://wilsonslawnmaintenance.github.io/calendar/calendar.ics",
+    "rss": "https://wilsonslawnmaintenance.github.io/calendar/feeds/rss.xml",
+    "json": "https://wilsonslawnmaintenance.github.io/calendar/feeds/events.json",
+    "description": "Wilson's Lawn Maintenance on GitHub keeps this calendar: anything its own pages publish is listed here, in your own time zone, ready for Google Calendar or any other app."
+  },
+  "events": []
+}

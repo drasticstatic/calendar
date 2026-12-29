@@ -2,23 +2,38 @@
 # slug: a short key (also the filter's word); calendar: its address, ending /; note: one line for its card.
 # also_when_titled (optional): words that file another home's gathering under this home's tab too, when its title
 # holds one of them; the gathering stays the listing home's and is marked with that home's name.
+# unofficial (optional): true for a home a friend set up before its person asked. Its name then says so everywhere here.
+# [home.look] (optional): what an entry's stub wears, in light and in dark: the ground, the ink on it and the mark's
+# colour, all taken from that home's own calendar (its theme/ on GitHub, or the arrival kit it loads), read Dec 29, 2026.
+# The mark is theme/marks/<slug>.svg; as_drawn = true keeps the mark's own colours. A home with no look of its own yet
+# leaves this out and wears the page's plain stub. The tests hold ink to 4.5 and marks to 3.
 [[home]]
 slug = "org"
 name = "ORG"
 calendar = "https://octagon-religious-research-group-org.github.io/calendar/"
 note = "ORG's own gatherings and the partner calls it takes part in."
+[home.look]  # Night Sanctuary's black and gold, Stone & Lapis by day, under ORG's octagon
+as_drawn = true
+light = { ground = "#ecebe6", ink = "#18306b", mark = "#22408a" }
+dark = { ground = "#0b0d12", ink = "#f1d78a", mark = "#f1d78a" }
 
 [[home]]
 slug = "pir"
 name = "PIR®"
 calendar = "https://psychedelicsinrecovery.github.io/calendar/"
 note = "Psychedelics in Recovery's meetings: online, hybrid and in person."
+[home.look]  # violet, under its still sky
+light = { ground = "#ede9fe", ink = "#3b1f6e", mark = "#6b3fd1" }
+dark = { ground = "#3b1f6e", ink = "#faf8ff", mark = "#c8aaff" }
 
 [[home]]
 slug = "entheo"
 name = "Entheo Community"
 calendar = "https://entheocommunity.github.io/calendar/"
 note = "Weekly assemblies, ceremonies, teachings, walks and retreats."
+[home.look]  # its pale sky, brick red words, the sprout that stands at each day
+light = { ground = "#cfe6f5", ink = "#721212", mark = "#3f6b32" }
+dark = { ground = "#22283a", ink = "#eebfb8", mark = "#a3c592" }
 
 [[home]]
 slug = "psanctuary"
@@ -26,3 +41,75 @@ name = "Psanctuary"
 calendar = "https://psanctuary.github.io/calendar/"
 note = "Psanctuary's own calendar. Its tab here also shows the gatherings other homes list for Psanctuary, each marked with the home that lists it."
 also_when_titled = ["Psanctuary"]
+[home.look]  # teal, and a spore print
+light = { ground = "#ccfbf1", ink = "#134e4a", mark = "#6a4c8c" }
+dark = { ground = "#134e4a", ink = "#ccfbf1", mark = "#c9b3e0" }
+
+[[home]]
+slug = "church"
+name = "Psanctuary Church"
+calendar = "https://psanctuarychurch.github.io/calendar/"
+note = "The church's gatherings, as its own pages publish them."
+[home.look]  # candlelight, and half a print rising
+light = { ground = "#eddcc0", ink = "#6e480a", mark = "#8a5b10" }
+dark = { ground = "#33230f", ink = "#f8dc9c", mark = "#f0c46a" }
+
+[[home]]
+slug = "thef"
+name = "The Holy Earth Foundation"
+calendar = "https://theholyearthfoundation.github.io/calendar/"
+note = "The Foundation's own calendar on GitHub."
+[home.look]  # morning mist and canopy, a leaf from its vine
+light = { ground = "#c8dbd1", ink = "#12312a", mark = "#744d06" }
+dark = { ground = "#16342d", ink = "#f4f8ee", mark = "#e9b949" }
+
+[[home]]
+slug = "wilsons"
+name = "Wilson's Lawn Maintenance"
+calendar = "https://wilsonslawnmaintenance.github.io/calendar/"
+note = "The lawn company's own calendar on GitHub."
+[home.look]  # mown grass, and the sun it sets beside today
+light = { ground = "#bfe387", ink = "#1a2e0a", mark = "#365314" }
+dark = { ground = "#25400f", ink = "#ecf1e6", mark = "#fbbf24" }
+
+[[home]]
+slug = "marketathlete"
+name = "Market Athlete"
+calendar = "https://marketathlete.github.io/calendar/"
+note = "Erkan's calendar on GitHub. Trading carries risk of loss."
+[home.look]  # steel by day, iron by night, the week ruled in vermilion
+light = { ground = "#e7eaec", ink = "#4f170b", mark = "#a32e14" }
+dark = { ground = "#201b17", ink = "#efe9df", mark = "#ff7752" }
+
+[[home]]
+slug = "taylordwraps"
+name = "Taylor'd Wraps"
+unofficial = true
+calendar = "https://taylordwraps.github.io/calendar/"
+note = "Set up by a friend, not by Taylor'd Wraps. The shop's own site is the real one."
+[home.look]  # a strip of cut vinyl
+light = { ground = "#fce7f3", ink = "#9d174d", mark = "#be185d" }
+dark = { ground = "#25131d", ink = "#f9a8d4", mark = "#f472b6" }
+
+[[home]]
+slug = "tmadealex"
+name = "TMade Alex"
+unofficial = true
+calendar = "https://tmadealex.github.io/calendar/"
+note = "Set up by a friend, not by TMade Alex, whose own pages are the real ones. Trading carries risk of loss."
+[home.look]  # the session sheet's corners and crosshair
+light = { ground = "#e6fafa", ink = "#0c1719", mark = "#249094" }
+dark = { ground = "#0c1719", ink = "#e6fafa", mark = "#34d4d8" }
+
+# These two calendars' own looks are still being made: the plain stub until then.
+[[home]]
+slug = "findyourfeathers"
+name = "Find Your Feathers"
+calendar = "https://findyourfeathers.github.io/calendar/"
+note = "A calendar kept ready on GitHub."
+
+[[home]]
+slug = "rhebekahstar"
+name = "RhebekahStar"
+calendar = "https://rhebekahstar.github.io/calendar/"
+note = "A calendar kept ready on GitHub."

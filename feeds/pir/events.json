@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "generated": "2026-12-17T18:27:31Z",
+  "generated": "2026-12-28T16:30:11Z",
   "calendar": {
     "name": "PIR® Calendar",
     "home": "Psychedelics in Recovery®",
@@ -12,1140 +12,6 @@
     "description": "PIR®'s meetings and events, from its own public calendars: online, hybrid, in person, service and special events. Each keeps its own time zone, and is shown in yours."
   },
   "events": [
-    {
-      "uid": "pir-women-beyond-sobriety-347fc6",
-      "title": "💃🏽 Women Beyond Sobriety",
-      "summary": "All female identifying people in recovery are welcome",
-      "start": "2023-07-13T10:00:00",
-      "end": "2023-07-13T11:00:00",
-      "all_day": false,
-      "timezone": "America/Los_Angeles",
-      "repeat": "FREQ=WEEKLY;BYDAY=TH",
-      "where": "online",
-      "online": true,
-      "status": "confirmed",
-      "url": "https://psychedelicsinrecovery.github.io/calendar/e/pir-women-beyond-sobriety-347fc6/",
-      "ics": "https://psychedelicsinrecovery.github.io/calendar/ics/pir-women-beyond-sobriety-347fc6.ics",
-      "ticketing_url": null,
-      "next": [
-        {
-          "start": "2026-12-17T18:00:00Z",
-          "end": "2026-12-17T19:00:00Z"
-        },
-        {
-          "start": "2026-12-24T18:00:00Z",
-          "end": "2026-12-24T19:00:00Z"
-        },
-        {
-          "start": "2026-12-31T18:00:00Z",
-          "end": "2026-12-31T19:00:00Z"
-        },
-        {
-          "start": "2027-01-07T18:00:00Z",
-          "end": "2027-01-07T19:00:00Z"
-        },
-        {
-          "start": "2027-01-14T18:00:00Z",
-          "end": "2027-01-14T19:00:00Z"
-        },
-        {
-          "start": "2027-01-21T18:00:00Z",
-          "end": "2027-01-21T19:00:00Z"
-        }
-      ]
-    },
-    {
-      "uid": "pir-pir-reykjavik-iceland-in-person-thursday-women-3dda7c",
-      "title": "🇮🇸 PIR® Reykjavik, Iceland [In-Person] (Thursday - Women)",
-      "summary": "A PIR® in-person meeting. Where it meets, and how, is on PIR's in-person meetings page.",
-      "start": "2026-12-10T18:30:00",
-      "end": "2026-12-10T19:30:00",
-      "all_day": false,
-      "timezone": "Atlantic/Reykjavik",
-      "repeat": "FREQ=WEEKLY;BYDAY=TH",
-      "where": "Reykjavik, Iceland",
-      "online": false,
-      "status": "confirmed",
-      "url": "https://psychedelicsinrecovery.github.io/calendar/e/pir-pir-reykjavik-iceland-in-person-thursday-women-3dda7c/",
-      "ics": "https://psychedelicsinrecovery.github.io/calendar/ics/pir-pir-reykjavik-iceland-in-person-thursday-women-3dda7c.ics",
-      "ticketing_url": null,
-      "next": [
-        {
-          "start": "2026-12-17T18:30:00Z",
-          "end": "2026-12-17T19:30:00Z"
-        },
-        {
-          "start": "2026-12-24T18:30:00Z",
-          "end": "2026-12-24T19:30:00Z"
-        },
-        {
-          "start": "2026-12-31T18:30:00Z",
-          "end": "2026-12-31T19:30:00Z"
-        },
-        {
-          "start": "2027-01-07T18:30:00Z",
-          "end": "2027-01-07T19:30:00Z"
-        },
-        {
-          "start": "2027-01-14T18:30:00Z",
-          "end": "2027-01-14T19:30:00Z"
-        },
-        {
-          "start": "2027-01-21T18:30:00Z",
-          "end": "2027-01-21T19:30:00Z"
-        }
-      ]
-    },
-    {
-      "uid": "pir-love-sexuality-relationships-403abd",
-      "title": "💞 Love, Sexuality & Relationships",
-      "summary": "This is a closed meeting for people who want to address acting out unhealthy relationship pattern",
-      "start": "2023-07-13T16:30:00",
-      "end": "2023-07-13T17:30:00",
-      "all_day": false,
-      "timezone": "America/Los_Angeles",
-      "repeat": "FREQ=WEEKLY;BYDAY=TH",
-      "where": "online",
-      "online": true,
-      "status": "confirmed",
-      "url": "https://psychedelicsinrecovery.github.io/calendar/e/pir-love-sexuality-relationships-403abd/",
-      "ics": "https://psychedelicsinrecovery.github.io/calendar/ics/pir-love-sexuality-relationships-403abd.ics",
-      "ticketing_url": null,
-      "next": [
-        {
-          "start": "2026-12-18T00:30:00Z",
-          "end": "2026-12-18T01:30:00Z"
-        },
-        {
-          "start": "2026-12-25T00:30:00Z",
-          "end": "2026-12-25T01:30:00Z"
-        },
-        {
-          "start": "2027-01-01T00:30:00Z",
-          "end": "2027-01-01T01:30:00Z"
-        },
-        {
-          "start": "2027-01-08T00:30:00Z",
-          "end": "2027-01-08T01:30:00Z"
-        },
-        {
-          "start": "2027-01-15T00:30:00Z",
-          "end": "2027-01-15T01:30:00Z"
-        },
-        {
-          "start": "2027-01-22T00:30:00Z",
-          "end": "2027-01-22T01:30:00Z"
-        }
-      ]
-    },
-    {
-      "uid": "pir-liminal-lounge-research-lab-fd5a12",
-      "title": "🧪 Liminal Lounge/Research Lab",
-      "summary": "🧪 Liminal Lounge invites those working to abstain, or moderate, or use responsibly to share their experiences in recovery from addiction.",
-      "start": "2024-02-22T17:30:00",
-      "end": "2024-02-22T18:30:00",
-      "all_day": false,
-      "timezone": "America/Los_Angeles",
-      "repeat": "FREQ=WEEKLY;BYDAY=TH",
-      "where": "online",
-      "online": true,
-      "status": "confirmed",
-      "url": "https://psychedelicsinrecovery.github.io/calendar/e/pir-liminal-lounge-research-lab-fd5a12/",
-      "ics": "https://psychedelicsinrecovery.github.io/calendar/ics/pir-liminal-lounge-research-lab-fd5a12.ics",
-      "ticketing_url": null,
-      "next": [
-        {
-          "start": "2026-12-18T01:30:00Z",
-          "end": "2026-12-18T02:30:00Z"
-        },
-        {
-          "start": "2026-12-25T01:30:00Z",
-          "end": "2026-12-25T02:30:00Z"
-        },
-        {
-          "start": "2027-01-01T01:30:00Z",
-          "end": "2027-01-01T02:30:00Z"
-        },
-        {
-          "start": "2027-01-08T01:30:00Z",
-          "end": "2027-01-08T02:30:00Z"
-        },
-        {
-          "start": "2027-01-15T01:30:00Z",
-          "end": "2027-01-15T02:30:00Z"
-        },
-        {
-          "start": "2027-01-22T01:30:00Z",
-          "end": "2027-01-22T02:30:00Z"
-        }
-      ]
-    },
-    {
-      "uid": "pir-og-meeting-6263f8",
-      "title": "🐣 OG Meeting",
-      "summary": "🐣 OG Meeting - Thursdays at 6:30pm PST / 9:30pm EST / 2:30am BST",
-      "start": "2023-07-13T18:30:00",
-      "end": "2023-07-13T19:30:00",
-      "all_day": false,
-      "timezone": "America/Los_Angeles",
-      "repeat": "FREQ=WEEKLY;BYDAY=TH",
-      "where": "online",
-      "online": true,
-      "status": "confirmed",
-      "url": "https://psychedelicsinrecovery.github.io/calendar/e/pir-og-meeting-6263f8/",
-      "ics": "https://psychedelicsinrecovery.github.io/calendar/ics/pir-og-meeting-6263f8.ics",
-      "ticketing_url": null,
-      "next": [
-        {
-          "start": "2026-12-18T02:30:00Z",
-          "end": "2026-12-18T03:30:00Z"
-        },
-        {
-          "start": "2026-12-25T02:30:00Z",
-          "end": "2026-12-25T03:30:00Z"
-        },
-        {
-          "start": "2027-01-01T02:30:00Z",
-          "end": "2027-01-01T03:30:00Z"
-        },
-        {
-          "start": "2027-01-08T02:30:00Z",
-          "end": "2027-01-08T03:30:00Z"
-        },
-        {
-          "start": "2027-01-15T02:30:00Z",
-          "end": "2027-01-15T03:30:00Z"
-        },
-        {
-          "start": "2027-01-22T02:30:00Z",
-          "end": "2027-01-22T03:30:00Z"
-        }
-      ]
-    },
-    {
-      "uid": "pir-glasgow-hybrid-meeting-1a21d6",
-      "title": "🏴󠁧󠁢󠁳󠁣󠁴󠁿 Glasgow 🌍Hybrid🌐 Meeting",
-      "summary": "Hybrid PIR® Meeting — join us in person 🌍 -OR- online 🌐 via Zoom",
-      "start": "2026-11-20T18:00:00",
-      "end": "2026-11-20T19:30:00",
-      "all_day": false,
-      "timezone": "Europe/London",
-      "repeat": "FREQ=WEEKLY;BYDAY=FR",
-      "where": "Glasgow, and online",
-      "online": false,
-      "status": "confirmed",
-      "url": "https://psychedelicsinrecovery.github.io/calendar/e/pir-glasgow-hybrid-meeting-1a21d6/",
-      "ics": "https://psychedelicsinrecovery.github.io/calendar/ics/pir-glasgow-hybrid-meeting-1a21d6.ics",
-      "ticketing_url": null,
-      "next": [
-        {
-          "start": "2026-12-18T18:00:00Z",
-          "end": "2026-12-18T19:30:00Z"
-        },
-        {
-          "start": "2026-12-25T18:00:00Z",
-          "end": "2026-12-25T19:30:00Z"
-        },
-        {
-          "start": "2027-01-01T18:00:00Z",
-          "end": "2027-01-01T19:30:00Z"
-        },
-        {
-          "start": "2027-01-08T18:00:00Z",
-          "end": "2027-01-08T19:30:00Z"
-        },
-        {
-          "start": "2027-01-15T18:00:00Z",
-          "end": "2027-01-15T19:30:00Z"
-        },
-        {
-          "start": "2027-01-22T18:00:00Z",
-          "end": "2027-01-22T19:30:00Z"
-        }
-      ]
-    },
-    {
-      "uid": "pir-11th-step-mysticism-mtg-5ab312",
-      "title": "🧙 11th Step Mysticism Mtg",
-      "summary": "A PIR® online meeting. How to join is on PIR's online meetings page.",
-      "start": "2023-07-14T10:30:00",
-      "end": "2023-07-14T11:30:00",
-      "all_day": false,
-      "timezone": "America/Los_Angeles",
-      "repeat": "FREQ=WEEKLY;BYDAY=FR",
-      "where": "online",
-      "online": true,
-      "status": "confirmed",
-      "url": "https://psychedelicsinrecovery.github.io/calendar/e/pir-11th-step-mysticism-mtg-5ab312/",
-      "ics": "https://psychedelicsinrecovery.github.io/calendar/ics/pir-11th-step-mysticism-mtg-5ab312.ics",
-      "ticketing_url": null,
-      "next": [
-        {
-          "start": "2026-12-18T18:30:00Z",
-          "end": "2026-12-18T19:30:00Z"
-        },
-        {
-          "start": "2026-12-25T18:30:00Z",
-          "end": "2026-12-25T19:30:00Z"
-        },
-        {
-          "start": "2027-01-01T18:30:00Z",
-          "end": "2027-01-01T19:30:00Z"
-        },
-        {
-          "start": "2027-01-08T18:30:00Z",
-          "end": "2027-01-08T19:30:00Z"
-        },
-        {
-          "start": "2027-01-15T18:30:00Z",
-          "end": "2027-01-15T19:30:00Z"
-        },
-        {
-          "start": "2027-01-22T18:30:00Z",
-          "end": "2027-01-22T19:30:00Z"
-        }
-      ]
-    },
-    {
-      "uid": "pir-pir-ann-arbor-mi-in-person-3rd-friday-78b24f",
-      "title": "🎓 PIR® Ann Arbor, MI [In-Person] (3rd Friday)",
-      "summary": "A PIR® in-person meeting. Where it meets, and how, is on PIR's in-person meetings page.",
-      "start": "2026-12-18T18:30:00",
-      "end": "2026-12-18T19:30:00",
-      "all_day": false,
-      "timezone": "America/New_York",
-      "repeat": "FREQ=MONTHLY;BYDAY=3FR",
-      "where": "Ann Arbor, MI",
-      "online": false,
-      "status": "confirmed",
-      "url": "https://psychedelicsinrecovery.github.io/calendar/e/pir-pir-ann-arbor-mi-in-person-3rd-friday-78b24f/",
-      "ics": "https://psychedelicsinrecovery.github.io/calendar/ics/pir-pir-ann-arbor-mi-in-person-3rd-friday-78b24f.ics",
-      "ticketing_url": null,
-      "next": [
-        {
-          "start": "2026-12-18T23:30:00Z",
-          "end": "2026-12-19T00:30:00Z"
-        },
-        {
-          "start": "2027-01-15T23:30:00Z",
-          "end": "2027-01-16T00:30:00Z"
-        },
-        {
-          "start": "2027-02-19T23:30:00Z",
-          "end": "2027-02-20T00:30:00Z"
-        },
-        {
-          "start": "2027-03-19T22:30:00Z",
-          "end": "2027-03-19T23:30:00Z"
-        },
-        {
-          "start": "2027-04-16T22:30:00Z",
-          "end": "2027-04-16T23:30:00Z"
-        },
-        {
-          "start": "2027-05-21T22:30:00Z",
-          "end": "2027-05-21T23:30:00Z"
-        }
-      ]
-    },
-    {
-      "uid": "pir-pir-austin-tx-in-person-friday-6-30-7-30-pm-ct-c-c89d6e",
-      "title": "🦇 PIR® Austin, TX [In-Person] (Friday 6:30-7:30 pm CT) [caution: location TBA weekly]",
-      "summary": "Meeting time: 6:30-7:30 pm Austin local (CT) - same instant as 4:30-5:30 pm Pacific.",
-      "start": "2026-12-11T18:30:00",
-      "end": "2026-12-11T19:30:00",
-      "all_day": false,
-      "timezone": "America/Chicago",
-      "repeat": "FREQ=WEEKLY;BYDAY=FR",
-      "where": "Austin, TX",
-      "online": false,
-      "status": "confirmed",
-      "url": "https://psychedelicsinrecovery.github.io/calendar/e/pir-pir-austin-tx-in-person-friday-6-30-7-30-pm-ct-c-c89d6e/",
-      "ics": "https://psychedelicsinrecovery.github.io/calendar/ics/pir-pir-austin-tx-in-person-friday-6-30-7-30-pm-ct-c-c89d6e.ics",
-      "ticketing_url": null,
-      "next": [
-        {
-          "start": "2026-12-19T00:30:00Z",
-          "end": "2026-12-19T01:30:00Z"
-        },
-        {
-          "start": "2026-12-26T00:30:00Z",
-          "end": "2026-12-26T01:30:00Z"
-        },
-        {
-          "start": "2027-01-02T00:30:00Z",
-          "end": "2027-01-02T01:30:00Z"
-        },
-        {
-          "start": "2027-01-09T00:30:00Z",
-          "end": "2027-01-09T01:30:00Z"
-        },
-        {
-          "start": "2027-01-16T00:30:00Z",
-          "end": "2027-01-16T01:30:00Z"
-        },
-        {
-          "start": "2027-01-23T00:30:00Z",
-          "end": "2027-01-23T01:30:00Z"
-        }
-      ]
-    },
-    {
-      "uid": "pir-friday-night-topic-discussion-402b15",
-      "title": "💬 Friday Night Topic/Discussion",
-      "summary": "Great for newcomers!",
-      "start": "2023-07-14T17:00:00",
-      "end": "2023-07-14T18:00:00",
-      "all_day": false,
-      "timezone": "America/Los_Angeles",
-      "repeat": "FREQ=WEEKLY;BYDAY=FR",
-      "where": "online",
-      "online": true,
-      "status": "confirmed",
-      "url": "https://psychedelicsinrecovery.github.io/calendar/e/pir-friday-night-topic-discussion-402b15/",
-      "ics": "https://psychedelicsinrecovery.github.io/calendar/ics/pir-friday-night-topic-discussion-402b15.ics",
-      "ticketing_url": null,
-      "next": [
-        {
-          "start": "2026-12-19T01:00:00Z",
-          "end": "2026-12-19T02:00:00Z"
-        },
-        {
-          "start": "2026-12-26T01:00:00Z",
-          "end": "2026-12-26T02:00:00Z"
-        },
-        {
-          "start": "2027-01-02T01:00:00Z",
-          "end": "2027-01-02T02:00:00Z"
-        },
-        {
-          "start": "2027-01-09T01:00:00Z",
-          "end": "2027-01-09T02:00:00Z"
-        },
-        {
-          "start": "2027-01-16T01:00:00Z",
-          "end": "2027-01-16T02:00:00Z"
-        },
-        {
-          "start": "2027-01-23T01:00:00Z",
-          "end": "2027-01-23T02:00:00Z"
-        }
-      ]
-    },
-    {
-      "uid": "pir-salt-lake-city-hybrid-meeting-8e2e48",
-      "title": "🧂 Salt Lake City 🌍Hybrid🌐 Meeting",
-      "summary": "Hybrid PIR® Meeting — join us in person 🌍 -OR- online 🌐 via Zoom",
-      "start": "2026-10-16T19:00:00",
-      "end": "2026-10-16T20:00:00",
-      "all_day": false,
-      "timezone": "America/Denver",
-      "repeat": "FREQ=WEEKLY;BYDAY=FR",
-      "where": "Salt Lake City, and online",
-      "online": false,
-      "status": "confirmed",
-      "url": "https://psychedelicsinrecovery.github.io/calendar/e/pir-salt-lake-city-hybrid-meeting-8e2e48/",
-      "ics": "https://psychedelicsinrecovery.github.io/calendar/ics/pir-salt-lake-city-hybrid-meeting-8e2e48.ics",
-      "ticketing_url": null,
-      "next": [
-        {
-          "start": "2026-12-19T02:00:00Z",
-          "end": "2026-12-19T03:00:00Z"
-        },
-        {
-          "start": "2026-12-26T02:00:00Z",
-          "end": "2026-12-26T03:00:00Z"
-        },
-        {
-          "start": "2027-01-02T02:00:00Z",
-          "end": "2027-01-02T03:00:00Z"
-        },
-        {
-          "start": "2027-01-09T02:00:00Z",
-          "end": "2027-01-09T03:00:00Z"
-        },
-        {
-          "start": "2027-01-16T02:00:00Z",
-          "end": "2027-01-16T03:00:00Z"
-        },
-        {
-          "start": "2027-01-23T02:00:00Z",
-          "end": "2027-01-23T03:00:00Z"
-        }
-      ]
-    },
-    {
-      "uid": "pir-morning-live-1ff422",
-      "title": "⛅️ Morning Live",
-      "summary": "Good for Beginners!",
-      "start": "2024-08-31T07:00:00",
-      "end": "2024-08-31T08:00:00",
-      "all_day": false,
-      "timezone": "America/Los_Angeles",
-      "repeat": "FREQ=WEEKLY;BYDAY=SA",
-      "where": "online",
-      "online": true,
-      "status": "confirmed",
-      "url": "https://psychedelicsinrecovery.github.io/calendar/e/pir-morning-live-1ff422/",
-      "ics": "https://psychedelicsinrecovery.github.io/calendar/ics/pir-morning-live-1ff422.ics",
-      "ticketing_url": null,
-      "next": [
-        {
-          "start": "2026-12-19T15:00:00Z",
-          "end": "2026-12-19T16:00:00Z"
-        },
-        {
-          "start": "2026-12-26T15:00:00Z",
-          "end": "2026-12-26T16:00:00Z"
-        },
-        {
-          "start": "2027-01-02T15:00:00Z",
-          "end": "2027-01-02T16:00:00Z"
-        },
-        {
-          "start": "2027-01-09T15:00:00Z",
-          "end": "2027-01-09T16:00:00Z"
-        },
-        {
-          "start": "2027-01-16T15:00:00Z",
-          "end": "2027-01-16T16:00:00Z"
-        },
-        {
-          "start": "2027-01-23T15:00:00Z",
-          "end": "2027-01-23T16:00:00Z"
-        }
-      ]
-    },
-    {
-      "uid": "pir-pir-nashville-goodlettsville-tn-in-person-259db1",
-      "title": "🎸 PIR® Nashville/Goodlettsville, TN [In-Person]",
-      "summary": "A PIR® in-person meeting. Where it meets, and how, is on PIR's in-person meetings page.",
-      "start": "2026-12-12T10:30:00",
-      "end": "2026-12-12T12:00:00",
-      "all_day": false,
-      "timezone": "America/Chicago",
-      "repeat": "FREQ=WEEKLY;BYDAY=SA",
-      "where": "Nashville/Goodlettsville, TN",
-      "online": false,
-      "status": "confirmed",
-      "url": "https://psychedelicsinrecovery.github.io/calendar/e/pir-pir-nashville-goodlettsville-tn-in-person-259db1/",
-      "ics": "https://psychedelicsinrecovery.github.io/calendar/ics/pir-pir-nashville-goodlettsville-tn-in-person-259db1.ics",
-      "ticketing_url": null,
-      "next": [
-        {
-          "start": "2026-12-19T16:30:00Z",
-          "end": "2026-12-19T18:00:00Z"
-        },
-        {
-          "start": "2026-12-26T16:30:00Z",
-          "end": "2026-12-26T18:00:00Z"
-        },
-        {
-          "start": "2027-01-02T16:30:00Z",
-          "end": "2027-01-02T18:00:00Z"
-        },
-        {
-          "start": "2027-01-09T16:30:00Z",
-          "end": "2027-01-09T18:00:00Z"
-        },
-        {
-          "start": "2027-01-16T16:30:00Z",
-          "end": "2027-01-16T18:00:00Z"
-        },
-        {
-          "start": "2027-01-23T16:30:00Z",
-          "end": "2027-01-23T18:00:00Z"
-        }
-      ]
-    },
-    {
-      "uid": "pir-gsr-servicemeeting-3rd-saturday-of-the-month-a7691d",
-      "title": "👷 GSR ServiceMeeting - 3rd Saturday of the month",
-      "summary": "A PIR® service meeting. How to take part is on PIR's service calendar page.",
-      "start": "2023-08-19T09:00:00",
-      "end": "2023-08-19T10:00:00",
-      "all_day": false,
-      "timezone": "America/Los_Angeles",
-      "repeat": "FREQ=MONTHLY;BYDAY=3SA",
-      "where": "online",
-      "online": true,
-      "status": "confirmed",
-      "url": "https://psychedelicsinrecovery.github.io/calendar/e/pir-gsr-servicemeeting-3rd-saturday-of-the-month-a7691d/",
-      "ics": "https://psychedelicsinrecovery.github.io/calendar/ics/pir-gsr-servicemeeting-3rd-saturday-of-the-month-a7691d.ics",
-      "ticketing_url": null,
-      "next": [
-        {
-          "start": "2026-12-19T17:00:00Z",
-          "end": "2026-12-19T18:00:00Z"
-        },
-        {
-          "start": "2027-01-16T17:00:00Z",
-          "end": "2027-01-16T18:00:00Z"
-        },
-        {
-          "start": "2027-02-20T17:00:00Z",
-          "end": "2027-02-20T18:00:00Z"
-        },
-        {
-          "start": "2027-03-20T16:00:00Z",
-          "end": "2027-03-20T17:00:00Z"
-        },
-        {
-          "start": "2027-04-17T16:00:00Z",
-          "end": "2027-04-17T17:00:00Z"
-        },
-        {
-          "start": "2027-05-15T16:00:00Z",
-          "end": "2027-05-15T17:00:00Z"
-        }
-      ]
-    },
-    {
-      "uid": "pir-underearners-anonymous-22ba06",
-      "title": "🤑 Underearners Anonymous",
-      "summary": "A PIR® online meeting. How to join is on PIR's online meetings page.",
-      "start": "2026-04-25T10:30:00",
-      "end": "2026-04-25T11:30:00",
-      "all_day": false,
-      "timezone": "America/Los_Angeles",
-      "repeat": "FREQ=WEEKLY;BYDAY=SA",
-      "where": "online",
-      "online": true,
-      "status": "confirmed",
-      "url": "https://psychedelicsinrecovery.github.io/calendar/e/pir-underearners-anonymous-22ba06/",
-      "ics": "https://psychedelicsinrecovery.github.io/calendar/ics/pir-underearners-anonymous-22ba06.ics",
-      "ticketing_url": null,
-      "next": [
-        {
-          "start": "2026-12-19T18:30:00Z",
-          "end": "2026-12-19T19:30:00Z"
-        },
-        {
-          "start": "2026-12-26T18:30:00Z",
-          "end": "2026-12-26T19:30:00Z"
-        },
-        {
-          "start": "2027-01-02T18:30:00Z",
-          "end": "2027-01-02T19:30:00Z"
-        },
-        {
-          "start": "2027-01-09T18:30:00Z",
-          "end": "2027-01-09T19:30:00Z"
-        },
-        {
-          "start": "2027-01-16T18:30:00Z",
-          "end": "2027-01-16T19:30:00Z"
-        },
-        {
-          "start": "2027-01-23T18:30:00Z",
-          "end": "2027-01-23T19:30:00Z"
-        }
-      ]
-    },
-    {
-      "uid": "pir-symphony-of-selves-womxyn-s-mtg-08d950",
-      "title": "🎼 Symphony of Selves Womxyn's Mtg",
-      "summary": "A PIR® online meeting. How to join is on PIR's online meetings page.",
-      "start": "2023-07-08T12:00:00",
-      "end": "2023-07-08T13:00:00",
-      "all_day": false,
-      "timezone": "America/Los_Angeles",
-      "repeat": "FREQ=WEEKLY;BYDAY=SA",
-      "where": "online",
-      "online": true,
-      "status": "confirmed",
-      "url": "https://psychedelicsinrecovery.github.io/calendar/e/pir-symphony-of-selves-womxyn-s-mtg-08d950/",
-      "ics": "https://psychedelicsinrecovery.github.io/calendar/ics/pir-symphony-of-selves-womxyn-s-mtg-08d950.ics",
-      "ticketing_url": null,
-      "next": [
-        {
-          "start": "2026-12-19T20:00:00Z",
-          "end": "2026-12-19T21:00:00Z"
-        },
-        {
-          "start": "2026-12-26T20:00:00Z",
-          "end": "2026-12-26T21:00:00Z"
-        },
-        {
-          "start": "2027-01-02T20:00:00Z",
-          "end": "2027-01-02T21:00:00Z"
-        },
-        {
-          "start": "2027-01-09T20:00:00Z",
-          "end": "2027-01-09T21:00:00Z"
-        },
-        {
-          "start": "2027-01-16T20:00:00Z",
-          "end": "2027-01-16T21:00:00Z"
-        },
-        {
-          "start": "2027-01-23T20:00:00Z",
-          "end": "2027-01-23T21:00:00Z"
-        }
-      ]
-    },
-    {
-      "uid": "pir-ramen-48bb95",
-      "title": "🍜 Ramen",
-      "summary": "A PIR® online meeting. How to join is on PIR's online meetings page.",
-      "start": "2024-08-31T16:00:00",
-      "end": "2024-08-31T17:00:00",
-      "all_day": false,
-      "timezone": "America/Los_Angeles",
-      "repeat": "FREQ=WEEKLY;BYDAY=SA",
-      "where": "online",
-      "online": true,
-      "status": "confirmed",
-      "url": "https://psychedelicsinrecovery.github.io/calendar/e/pir-ramen-48bb95/",
-      "ics": "https://psychedelicsinrecovery.github.io/calendar/ics/pir-ramen-48bb95.ics",
-      "ticketing_url": null,
-      "next": [
-        {
-          "start": "2026-12-20T00:00:00Z",
-          "end": "2026-12-20T01:00:00Z"
-        },
-        {
-          "start": "2026-12-27T00:00:00Z",
-          "end": "2026-12-27T01:00:00Z"
-        },
-        {
-          "start": "2027-01-03T00:00:00Z",
-          "end": "2027-01-03T01:00:00Z"
-        },
-        {
-          "start": "2027-01-10T00:00:00Z",
-          "end": "2027-01-10T01:00:00Z"
-        },
-        {
-          "start": "2027-01-17T00:00:00Z",
-          "end": "2027-01-17T01:00:00Z"
-        },
-        {
-          "start": "2027-01-24T00:00:00Z",
-          "end": "2027-01-24T01:00:00Z"
-        }
-      ]
-    },
-    {
-      "uid": "pir-pir-provo-ut-in-person-8e4484",
-      "title": "🎿 PIR® Provo, UT [In-Person]",
-      "summary": "A PIR® in-person meeting. Where it meets, and how, is on PIR's in-person meetings page.",
-      "start": "2026-12-12T18:30:00",
-      "end": "2026-12-12T19:30:00",
-      "all_day": false,
-      "timezone": "America/Denver",
-      "repeat": "FREQ=WEEKLY;BYDAY=SA",
-      "where": "Provo, UT",
-      "online": false,
-      "status": "confirmed",
-      "url": "https://psychedelicsinrecovery.github.io/calendar/e/pir-pir-provo-ut-in-person-8e4484/",
-      "ics": "https://psychedelicsinrecovery.github.io/calendar/ics/pir-pir-provo-ut-in-person-8e4484.ics",
-      "ticketing_url": null,
-      "next": [
-        {
-          "start": "2026-12-20T01:30:00Z",
-          "end": "2026-12-20T02:30:00Z"
-        },
-        {
-          "start": "2026-12-27T01:30:00Z",
-          "end": "2026-12-27T02:30:00Z"
-        },
-        {
-          "start": "2027-01-03T01:30:00Z",
-          "end": "2027-01-03T02:30:00Z"
-        },
-        {
-          "start": "2027-01-10T01:30:00Z",
-          "end": "2027-01-10T02:30:00Z"
-        },
-        {
-          "start": "2027-01-17T01:30:00Z",
-          "end": "2027-01-17T02:30:00Z"
-        },
-        {
-          "start": "2027-01-24T01:30:00Z",
-          "end": "2027-01-24T02:30:00Z"
-        }
-      ]
-    },
-    {
-      "uid": "pir-men-s-meeting-eb6821",
-      "title": "👨‍🎨 Men's Meeting",
-      "summary": "A PIR® online meeting. How to join is on PIR's online meetings page.",
-      "start": "2023-07-08T18:00:00",
-      "end": "2023-07-08T19:00:00",
-      "all_day": false,
-      "timezone": "America/Los_Angeles",
-      "repeat": "FREQ=WEEKLY;BYDAY=SA",
-      "where": "online",
-      "online": true,
-      "status": "confirmed",
-      "url": "https://psychedelicsinrecovery.github.io/calendar/e/pir-men-s-meeting-eb6821/",
-      "ics": "https://psychedelicsinrecovery.github.io/calendar/ics/pir-men-s-meeting-eb6821.ics",
-      "ticketing_url": null,
-      "next": [
-        {
-          "start": "2026-12-20T02:00:00Z",
-          "end": "2026-12-20T03:00:00Z"
-        },
-        {
-          "start": "2026-12-27T02:00:00Z",
-          "end": "2026-12-27T03:00:00Z"
-        },
-        {
-          "start": "2027-01-03T02:00:00Z",
-          "end": "2027-01-03T03:00:00Z"
-        },
-        {
-          "start": "2027-01-10T02:00:00Z",
-          "end": "2027-01-10T03:00:00Z"
-        },
-        {
-          "start": "2027-01-17T02:00:00Z",
-          "end": "2027-01-17T03:00:00Z"
-        },
-        {
-          "start": "2027-01-24T02:00:00Z",
-          "end": "2027-01-24T03:00:00Z"
-        }
-      ]
-    },
-    {
-      "uid": "pir-pir-edinburgh-uk-in-person-8046c8",
-      "title": "🏴󠁧󠁢󠁳󠁣󠁴󠁿 PIR® Edinburgh, UK [In-Person]",
-      "summary": "A PIR® in-person meeting. Where it meets, and how, is on PIR's in-person meetings page.",
-      "start": "2026-12-06T15:00:00",
-      "end": "2026-12-06T16:00:00",
-      "all_day": false,
-      "timezone": "Europe/London",
-      "repeat": "FREQ=WEEKLY;BYDAY=SU",
-      "where": "Edinburgh, UK",
-      "online": false,
-      "status": "confirmed",
-      "url": "https://psychedelicsinrecovery.github.io/calendar/e/pir-pir-edinburgh-uk-in-person-8046c8/",
-      "ics": "https://psychedelicsinrecovery.github.io/calendar/ics/pir-pir-edinburgh-uk-in-person-8046c8.ics",
-      "ticketing_url": null,
-      "next": [
-        {
-          "start": "2026-12-20T15:00:00Z",
-          "end": "2026-12-20T16:00:00Z"
-        },
-        {
-          "start": "2026-12-27T15:00:00Z",
-          "end": "2026-12-27T16:00:00Z"
-        },
-        {
-          "start": "2027-01-03T15:00:00Z",
-          "end": "2027-01-03T16:00:00Z"
-        },
-        {
-          "start": "2027-01-10T15:00:00Z",
-          "end": "2027-01-10T16:00:00Z"
-        },
-        {
-          "start": "2027-01-17T15:00:00Z",
-          "end": "2027-01-17T16:00:00Z"
-        },
-        {
-          "start": "2027-01-24T15:00:00Z",
-          "end": "2027-01-24T16:00:00Z"
-        }
-      ]
-    },
-    {
-      "uid": "pir-big-book-study-ae0c19",
-      "title": "📖 Big Book Study",
-      "summary": "A PIR® online meeting. How to join is on PIR's online meetings page.",
-      "start": "2023-07-09T08:00:00",
-      "end": "2023-07-09T09:00:00",
-      "all_day": false,
-      "timezone": "America/Los_Angeles",
-      "repeat": "FREQ=WEEKLY;BYDAY=SU",
-      "where": "online",
-      "online": true,
-      "status": "confirmed",
-      "url": "https://psychedelicsinrecovery.github.io/calendar/e/pir-big-book-study-ae0c19/",
-      "ics": "https://psychedelicsinrecovery.github.io/calendar/ics/pir-big-book-study-ae0c19.ics",
-      "ticketing_url": null,
-      "next": [
-        {
-          "start": "2026-12-20T16:00:00Z",
-          "end": "2026-12-20T17:00:00Z"
-        },
-        {
-          "start": "2026-12-27T16:00:00Z",
-          "end": "2026-12-27T17:00:00Z"
-        },
-        {
-          "start": "2027-01-03T16:00:00Z",
-          "end": "2027-01-03T17:00:00Z"
-        },
-        {
-          "start": "2027-01-10T16:00:00Z",
-          "end": "2027-01-10T17:00:00Z"
-        },
-        {
-          "start": "2027-01-17T16:00:00Z",
-          "end": "2027-01-17T17:00:00Z"
-        },
-        {
-          "start": "2027-01-24T16:00:00Z",
-          "end": "2027-01-24T17:00:00Z"
-        }
-      ]
-    },
-    {
-      "uid": "pir-detach-with-love-bf9778",
-      "title": "❤️‍🩹 Detach with Love",
-      "summary": "A PIR® online meeting. How to join is on PIR's online meetings page.",
-      "start": "2023-07-09T10:00:00",
-      "end": "2023-07-09T11:00:00",
-      "all_day": false,
-      "timezone": "America/Los_Angeles",
-      "repeat": "FREQ=WEEKLY;BYDAY=SU",
-      "where": "online",
-      "online": true,
-      "status": "confirmed",
-      "url": "https://psychedelicsinrecovery.github.io/calendar/e/pir-detach-with-love-bf9778/",
-      "ics": "https://psychedelicsinrecovery.github.io/calendar/ics/pir-detach-with-love-bf9778.ics",
-      "ticketing_url": null,
-      "next": [
-        {
-          "start": "2026-12-20T18:00:00Z",
-          "end": "2026-12-20T19:00:00Z"
-        },
-        {
-          "start": "2026-12-27T18:00:00Z",
-          "end": "2026-12-27T19:00:00Z"
-        },
-        {
-          "start": "2027-01-03T18:00:00Z",
-          "end": "2027-01-03T19:00:00Z"
-        },
-        {
-          "start": "2027-01-10T18:00:00Z",
-          "end": "2027-01-10T19:00:00Z"
-        },
-        {
-          "start": "2027-01-17T18:00:00Z",
-          "end": "2027-01-17T19:00:00Z"
-        },
-        {
-          "start": "2027-01-24T18:00:00Z",
-          "end": "2027-01-24T19:00:00Z"
-        }
-      ]
-    },
-    {
-      "uid": "pir-pir-francophone-french-speaking-meeting-2dae24",
-      "title": "🇫🇷 PIR Francophone (French-Speaking) Meeting",
-      "summary": "French-Speaking PIR® Meeting — Sundays",
-      "start": "2026-11-29T19:00:00",
-      "end": "2026-11-29T20:00:00",
-      "all_day": false,
-      "timezone": "Europe/London",
-      "repeat": "FREQ=WEEKLY;BYDAY=SU",
-      "where": "online",
-      "online": true,
-      "status": "confirmed",
-      "url": "https://psychedelicsinrecovery.github.io/calendar/e/pir-pir-francophone-french-speaking-meeting-2dae24/",
-      "ics": "https://psychedelicsinrecovery.github.io/calendar/ics/pir-pir-francophone-french-speaking-meeting-2dae24.ics",
-      "ticketing_url": null,
-      "next": [
-        {
-          "start": "2026-12-20T19:00:00Z",
-          "end": "2026-12-20T20:00:00Z"
-        },
-        {
-          "start": "2026-12-27T19:00:00Z",
-          "end": "2026-12-27T20:00:00Z"
-        },
-        {
-          "start": "2027-01-03T19:00:00Z",
-          "end": "2027-01-03T20:00:00Z"
-        },
-        {
-          "start": "2027-01-10T19:00:00Z",
-          "end": "2027-01-10T20:00:00Z"
-        },
-        {
-          "start": "2027-01-17T19:00:00Z",
-          "end": "2027-01-17T20:00:00Z"
-        },
-        {
-          "start": "2027-01-24T19:00:00Z",
-          "end": "2027-01-24T20:00:00Z"
-        }
-      ]
-    },
-    {
-      "uid": "pir-bipoc-meeting-fffe8a",
-      "title": "🎨 BIPOC ✊🏾 Meeting",
-      "summary": "This is a closed meeting for those for those identifying as Black, Brown, Indigenous and People of Color",
-      "start": "2023-07-09T15:30:00",
-      "end": "2023-07-09T16:30:00",
-      "all_day": false,
-      "timezone": "America/Los_Angeles",
-      "repeat": "FREQ=WEEKLY;BYDAY=SU",
-      "where": "online",
-      "online": true,
-      "status": "confirmed",
-      "url": "https://psychedelicsinrecovery.github.io/calendar/e/pir-bipoc-meeting-fffe8a/",
-      "ics": "https://psychedelicsinrecovery.github.io/calendar/ics/pir-bipoc-meeting-fffe8a.ics",
-      "ticketing_url": null,
-      "next": [
-        {
-          "start": "2026-12-20T23:30:00Z",
-          "end": "2026-12-21T00:30:00Z"
-        },
-        {
-          "start": "2026-12-27T23:30:00Z",
-          "end": "2026-12-28T00:30:00Z"
-        },
-        {
-          "start": "2027-01-03T23:30:00Z",
-          "end": "2027-01-04T00:30:00Z"
-        },
-        {
-          "start": "2027-01-10T23:30:00Z",
-          "end": "2027-01-11T00:30:00Z"
-        },
-        {
-          "start": "2027-01-17T23:30:00Z",
-          "end": "2027-01-18T00:30:00Z"
-        },
-        {
-          "start": "2027-01-24T23:30:00Z",
-          "end": "2027-01-25T00:30:00Z"
-        }
-      ]
-    },
-    {
-      "uid": "pir-pir-dallas-tx-in-person-52797b",
-      "title": "🤠 PIR® Dallas, TX [In-Person]",
-      "summary": "A PIR® in-person meeting. Where it meets, and how, is on PIR's in-person meetings page.",
-      "start": "2026-12-06T18:00:00",
-      "end": "2026-12-06T19:00:00",
-      "all_day": false,
-      "timezone": "America/Chicago",
-      "repeat": "FREQ=WEEKLY;BYDAY=SU",
-      "where": "Dallas, TX",
-      "online": false,
-      "status": "confirmed",
-      "url": "https://psychedelicsinrecovery.github.io/calendar/e/pir-pir-dallas-tx-in-person-52797b/",
-      "ics": "https://psychedelicsinrecovery.github.io/calendar/ics/pir-pir-dallas-tx-in-person-52797b.ics",
-      "ticketing_url": null,
-      "next": [
-        {
-          "start": "2026-12-21T00:00:00Z",
-          "end": "2026-12-21T01:00:00Z"
-        },
-        {
-          "start": "2026-12-28T00:00:00Z",
-          "end": "2026-12-28T01:00:00Z"
-        },
-        {
-          "start": "2027-01-04T00:00:00Z",
-          "end": "2027-01-04T01:00:00Z"
-        },
-        {
-          "start": "2027-01-11T00:00:00Z",
-          "end": "2027-01-11T01:00:00Z"
-        },
-        {
-          "start": "2027-01-18T00:00:00Z",
-          "end": "2027-01-18T01:00:00Z"
-        },
-        {
-          "start": "2027-01-25T00:00:00Z",
-          "end": "2027-01-25T01:00:00Z"
-        }
-      ]
-    },
-    {
-      "uid": "pir-integration-df2669",
-      "title": "🧩 Integration",
-      "summary": "🧩 Integration - Sundays at 5pm PST / 8pm EST / 1am BST",
-      "start": "2023-07-09T17:00:00",
-      "end": "2023-07-09T18:00:00",
-      "all_day": false,
-      "timezone": "America/Los_Angeles",
-      "repeat": "FREQ=WEEKLY;BYDAY=SU",
-      "where": "online",
-      "online": true,
-      "status": "confirmed",
-      "url": "https://psychedelicsinrecovery.github.io/calendar/e/pir-integration-df2669/",
-      "ics": "https://psychedelicsinrecovery.github.io/calendar/ics/pir-integration-df2669.ics",
-      "ticketing_url": null,
-      "next": [
-        {
-          "start": "2026-12-21T01:00:00Z",
-          "end": "2026-12-21T02:00:00Z"
-        },
-        {
-          "start": "2026-12-28T01:00:00Z",
-          "end": "2026-12-28T02:00:00Z"
-        },
-        {
-          "start": "2027-01-04T01:00:00Z",
-          "end": "2027-01-04T02:00:00Z"
-        },
-        {
-          "start": "2027-01-11T01:00:00Z",
-          "end": "2027-01-11T02:00:00Z"
-        },
-        {
-          "start": "2027-01-18T01:00:00Z",
-          "end": "2027-01-18T02:00:00Z"
-        },
-        {
-          "start": "2027-01-25T01:00:00Z",
-          "end": "2027-01-25T02:00:00Z"
-        }
-      ]
-    },
-    {
-      "uid": "pir-conscious-contact-meditation-a096d4",
-      "title": "🧘🏽‍♂️ Conscious Contact Meditation",
-      "summary": "A PIR® online meeting. How to join is on PIR's online meetings page.",
-      "start": "2023-07-10T06:00:00",
-      "end": "2023-07-10T07:00:00",
-      "all_day": false,
-      "timezone": "America/Los_Angeles",
-      "repeat": "FREQ=WEEKLY;BYDAY=MO",
-      "where": "online",
-      "online": true,
-      "status": "confirmed",
-      "url": "https://psychedelicsinrecovery.github.io/calendar/e/pir-conscious-contact-meditation-a096d4/",
-      "ics": "https://psychedelicsinrecovery.github.io/calendar/ics/pir-conscious-contact-meditation-a096d4.ics",
-      "ticketing_url": null,
-      "next": [
-        {
-          "start": "2026-12-21T14:00:00Z",
-          "end": "2026-12-21T15:00:00Z"
-        },
-        {
-          "start": "2026-12-28T14:00:00Z",
-          "end": "2026-12-28T15:00:00Z"
-        },
-        {
-          "start": "2027-01-04T14:00:00Z",
-          "end": "2027-01-04T15:00:00Z"
-        },
-        {
-          "start": "2027-01-11T14:00:00Z",
-          "end": "2027-01-11T15:00:00Z"
-        },
-        {
-          "start": "2027-01-18T14:00:00Z",
-          "end": "2027-01-18T15:00:00Z"
-        },
-        {
-          "start": "2027-01-25T14:00:00Z",
-          "end": "2027-01-25T15:00:00Z"
-        }
-      ]
-    },
     {
       "uid": "pir-womxn-s-mtg-b02079",
       "title": "🦸‍♀️ Womxn's Mtg",
@@ -1162,10 +28,6 @@
       "ics": "https://psychedelicsinrecovery.github.io/calendar/ics/pir-womxn-s-mtg-b02079.ics",
       "ticketing_url": null,
       "next": [
-        {
-          "start": "2026-12-21T17:00:00Z",
-          "end": "2026-12-21T18:00:00Z"
-        },
         {
           "start": "2026-12-28T17:00:00Z",
           "end": "2026-12-28T18:00:00Z"
@@ -1185,6 +47,10 @@
         {
           "start": "2027-01-25T17:00:00Z",
           "end": "2027-01-25T18:00:00Z"
+        },
+        {
+          "start": "2027-02-01T17:00:00Z",
+          "end": "2027-02-01T18:00:00Z"
         }
       ]
     },
@@ -1205,10 +71,6 @@
       "ticketing_url": null,
       "next": [
         {
-          "start": "2026-12-21T18:00:00Z",
-          "end": "2026-12-21T19:00:00Z"
-        },
-        {
           "start": "2026-12-28T18:00:00Z",
           "end": "2026-12-28T19:00:00Z"
         },
@@ -1227,6 +89,10 @@
         {
           "start": "2027-01-25T18:00:00Z",
           "end": "2027-01-25T19:00:00Z"
+        },
+        {
+          "start": "2027-02-01T18:00:00Z",
+          "end": "2027-02-01T19:00:00Z"
         }
       ]
     },
@@ -1247,10 +113,6 @@
       "ticketing_url": null,
       "next": [
         {
-          "start": "2026-12-21T18:30:00Z",
-          "end": "2026-12-21T19:45:00Z"
-        },
-        {
           "start": "2026-12-28T18:30:00Z",
           "end": "2026-12-28T19:45:00Z"
         },
@@ -1269,6 +131,10 @@
         {
           "start": "2027-01-25T18:30:00Z",
           "end": "2027-01-25T19:45:00Z"
+        },
+        {
+          "start": "2027-02-01T18:30:00Z",
+          "end": "2027-02-01T19:45:00Z"
         }
       ]
     },
@@ -1289,10 +155,6 @@
       "ticketing_url": null,
       "next": [
         {
-          "start": "2026-12-22T01:00:00Z",
-          "end": "2026-12-22T02:00:00Z"
-        },
-        {
           "start": "2026-12-29T01:00:00Z",
           "end": "2026-12-29T02:00:00Z"
         },
@@ -1311,6 +173,10 @@
         {
           "start": "2027-01-26T01:00:00Z",
           "end": "2027-01-26T02:00:00Z"
+        },
+        {
+          "start": "2027-02-02T01:00:00Z",
+          "end": "2027-02-02T02:00:00Z"
         }
       ]
     },
@@ -1331,10 +197,6 @@
       "ticketing_url": null,
       "next": [
         {
-          "start": "2026-12-22T03:30:00Z",
-          "end": "2026-12-22T04:30:00Z"
-        },
-        {
           "start": "2026-12-29T03:30:00Z",
           "end": "2026-12-29T04:30:00Z"
         },
@@ -1353,6 +215,10 @@
         {
           "start": "2027-01-26T03:30:00Z",
           "end": "2027-01-26T04:30:00Z"
+        },
+        {
+          "start": "2027-02-02T03:30:00Z",
+          "end": "2027-02-02T04:30:00Z"
         }
       ]
     },
@@ -1373,10 +239,6 @@
       "ticketing_url": null,
       "next": [
         {
-          "start": "2026-12-22T18:30:00Z",
-          "end": "2026-12-22T19:30:00Z"
-        },
-        {
           "start": "2026-12-29T18:30:00Z",
           "end": "2026-12-29T19:30:00Z"
         },
@@ -1395,6 +257,10 @@
         {
           "start": "2027-01-26T18:30:00Z",
           "end": "2027-01-26T19:30:00Z"
+        },
+        {
+          "start": "2027-02-02T18:30:00Z",
+          "end": "2027-02-02T19:30:00Z"
         }
       ]
     },
@@ -1415,10 +281,6 @@
       "ticketing_url": null,
       "next": [
         {
-          "start": "2026-12-23T00:00:00Z",
-          "end": "2026-12-23T01:00:00Z"
-        },
-        {
           "start": "2026-12-30T00:00:00Z",
           "end": "2026-12-30T01:00:00Z"
         },
@@ -1437,6 +299,10 @@
         {
           "start": "2027-01-27T00:00:00Z",
           "end": "2027-01-27T01:00:00Z"
+        },
+        {
+          "start": "2027-02-03T00:00:00Z",
+          "end": "2027-02-03T01:00:00Z"
         }
       ]
     },
@@ -1457,10 +323,6 @@
       "ticketing_url": null,
       "next": [
         {
-          "start": "2026-12-23T01:00:00Z",
-          "end": "2026-12-23T02:00:00Z"
-        },
-        {
           "start": "2026-12-30T01:00:00Z",
           "end": "2026-12-30T02:00:00Z"
         },
@@ -1479,6 +341,10 @@
         {
           "start": "2027-01-27T01:00:00Z",
           "end": "2027-01-27T02:00:00Z"
+        },
+        {
+          "start": "2027-02-03T01:00:00Z",
+          "end": "2027-02-03T02:00:00Z"
         }
       ]
     },
@@ -1499,10 +365,6 @@
       "ticketing_url": null,
       "next": [
         {
-          "start": "2026-12-23T02:00:00Z",
-          "end": "2026-12-23T03:00:00Z"
-        },
-        {
           "start": "2026-12-30T02:00:00Z",
           "end": "2026-12-30T03:00:00Z"
         },
@@ -1521,6 +383,10 @@
         {
           "start": "2027-01-27T02:00:00Z",
           "end": "2027-01-27T03:00:00Z"
+        },
+        {
+          "start": "2027-02-03T02:00:00Z",
+          "end": "2027-02-03T03:00:00Z"
         }
       ]
     },
@@ -1541,10 +407,6 @@
       "ticketing_url": null,
       "next": [
         {
-          "start": "2026-12-23T03:00:00Z",
-          "end": "2026-12-23T04:00:00Z"
-        },
-        {
           "start": "2026-12-30T03:00:00Z",
           "end": "2026-12-30T04:00:00Z"
         },
@@ -1563,6 +425,10 @@
         {
           "start": "2027-01-27T03:00:00Z",
           "end": "2027-01-27T04:00:00Z"
+        },
+        {
+          "start": "2027-02-03T03:00:00Z",
+          "end": "2027-02-03T04:00:00Z"
         }
       ]
     },
@@ -1583,10 +449,6 @@
       "ticketing_url": null,
       "next": [
         {
-          "start": "2026-12-23T18:30:00Z",
-          "end": "2026-12-23T19:30:00Z"
-        },
-        {
           "start": "2026-12-30T18:30:00Z",
           "end": "2026-12-30T19:30:00Z"
         },
@@ -1605,6 +467,10 @@
         {
           "start": "2027-01-27T18:30:00Z",
           "end": "2027-01-27T19:30:00Z"
+        },
+        {
+          "start": "2027-02-03T18:30:00Z",
+          "end": "2027-02-03T19:30:00Z"
         }
       ]
     },
@@ -1625,10 +491,6 @@
       "ticketing_url": null,
       "next": [
         {
-          "start": "2026-12-23T23:00:00Z",
-          "end": "2026-12-24T00:00:00Z"
-        },
-        {
           "start": "2026-12-30T23:00:00Z",
           "end": "2026-12-31T00:00:00Z"
         },
@@ -1647,6 +509,10 @@
         {
           "start": "2027-01-27T23:00:00Z",
           "end": "2027-01-28T00:00:00Z"
+        },
+        {
+          "start": "2027-02-03T23:00:00Z",
+          "end": "2027-02-04T00:00:00Z"
         }
       ]
     },
@@ -1667,10 +533,6 @@
       "ticketing_url": null,
       "next": [
         {
-          "start": "2026-12-23T23:30:00Z",
-          "end": "2026-12-24T01:00:00Z"
-        },
-        {
           "start": "2026-12-30T23:30:00Z",
           "end": "2026-12-31T01:00:00Z"
         },
@@ -1689,55 +551,17 @@
         {
           "start": "2027-01-27T23:30:00Z",
           "end": "2027-01-28T01:00:00Z"
-        }
-      ]
-    },
-    {
-      "uid": "pir-pir-charlotte-nc-in-person-223000",
-      "title": "👑 PIR® Charlotte, NC [In-Person]",
-      "summary": "A PIR® in-person meeting. Where it meets, and how, is on PIR's in-person meetings page.",
-      "start": "2026-12-09T19:00:00",
-      "end": "2026-12-09T20:00:00",
-      "all_day": false,
-      "timezone": "America/New_York",
-      "repeat": "FREQ=WEEKLY;INTERVAL=2;BYDAY=WE",
-      "where": "Charlotte, NC",
-      "online": false,
-      "status": "confirmed",
-      "url": "https://psychedelicsinrecovery.github.io/calendar/e/pir-pir-charlotte-nc-in-person-223000/",
-      "ics": "https://psychedelicsinrecovery.github.io/calendar/ics/pir-pir-charlotte-nc-in-person-223000.ics",
-      "ticketing_url": null,
-      "next": [
-        {
-          "start": "2026-12-24T00:00:00Z",
-          "end": "2026-12-24T01:00:00Z"
         },
         {
-          "start": "2027-01-07T00:00:00Z",
-          "end": "2027-01-07T01:00:00Z"
-        },
-        {
-          "start": "2027-01-21T00:00:00Z",
-          "end": "2027-01-21T01:00:00Z"
-        },
-        {
-          "start": "2027-02-04T00:00:00Z",
+          "start": "2027-02-03T23:30:00Z",
           "end": "2027-02-04T01:00:00Z"
-        },
-        {
-          "start": "2027-02-18T00:00:00Z",
-          "end": "2027-02-18T01:00:00Z"
-        },
-        {
-          "start": "2027-03-04T00:00:00Z",
-          "end": "2027-03-04T01:00:00Z"
         }
       ]
     },
     {
       "uid": "pir-step-study-91f6a2",
       "title": "🧱 Step Study",
-      "summary": "🧱 Step Study - Wednesdays at 4pm PST / 7pm EST / 12am BST",
+      "summary": "A PIR® online meeting. How to join is on PIR's online meetings page.",
       "start": "2023-07-12T16:00:00",
       "end": "2023-07-12T17:00:00",
       "all_day": false,
@@ -1750,10 +574,6 @@
       "ics": "https://psychedelicsinrecovery.github.io/calendar/ics/pir-step-study-91f6a2.ics",
       "ticketing_url": null,
       "next": [
-        {
-          "start": "2026-12-24T00:00:00Z",
-          "end": "2026-12-24T01:00:00Z"
-        },
         {
           "start": "2026-12-31T00:00:00Z",
           "end": "2026-12-31T01:00:00Z"
@@ -1773,6 +593,10 @@
         {
           "start": "2027-01-28T00:00:00Z",
           "end": "2027-01-28T01:00:00Z"
+        },
+        {
+          "start": "2027-02-04T00:00:00Z",
+          "end": "2027-02-04T01:00:00Z"
         }
       ]
     },
@@ -1793,10 +617,6 @@
       "ticketing_url": null,
       "next": [
         {
-          "start": "2026-12-24T00:30:00Z",
-          "end": "2026-12-24T02:00:00Z"
-        },
-        {
           "start": "2026-12-31T00:30:00Z",
           "end": "2026-12-31T02:00:00Z"
         },
@@ -1815,6 +635,10 @@
         {
           "start": "2027-01-28T00:30:00Z",
           "end": "2027-01-28T02:00:00Z"
+        },
+        {
+          "start": "2027-02-04T00:30:00Z",
+          "end": "2027-02-04T02:00:00Z"
         }
       ]
     },
@@ -1835,10 +659,6 @@
       "ticketing_url": null,
       "next": [
         {
-          "start": "2026-12-24T02:00:00Z",
-          "end": "2026-12-24T03:15:00Z"
-        },
-        {
           "start": "2026-12-31T02:00:00Z",
           "end": "2026-12-31T03:15:00Z"
         },
@@ -1857,6 +677,10 @@
         {
           "start": "2027-01-28T02:00:00Z",
           "end": "2027-01-28T03:15:00Z"
+        },
+        {
+          "start": "2027-02-04T02:00:00Z",
+          "end": "2027-02-04T03:15:00Z"
         }
       ]
     },
@@ -1877,10 +701,6 @@
       "ticketing_url": null,
       "next": [
         {
-          "start": "2026-12-24T02:00:00Z",
-          "end": "2026-12-24T03:00:00Z"
-        },
-        {
           "start": "2026-12-31T02:00:00Z",
           "end": "2026-12-31T03:00:00Z"
         },
@@ -1899,6 +719,10 @@
         {
           "start": "2027-01-28T02:00:00Z",
           "end": "2027-01-28T03:00:00Z"
+        },
+        {
+          "start": "2027-02-04T02:00:00Z",
+          "end": "2027-02-04T03:00:00Z"
         }
       ]
     },
@@ -1919,10 +743,6 @@
       "ticketing_url": null,
       "next": [
         {
-          "start": "2026-12-24T14:00:00Z",
-          "end": "2026-12-24T15:00:00Z"
-        },
-        {
           "start": "2026-12-31T14:00:00Z",
           "end": "2026-12-31T15:00:00Z"
         },
@@ -1941,48 +761,304 @@
         {
           "start": "2027-01-28T14:00:00Z",
           "end": "2027-01-28T15:00:00Z"
+        },
+        {
+          "start": "2027-02-04T14:00:00Z",
+          "end": "2027-02-04T15:00:00Z"
         }
       ]
     },
     {
-      "uid": "pir-fellowship-of-the-spirit-surprise-speaker-meetin-45cb3f",
-      "title": "🧏🏽‍♂️ Fellowship of the Spirit - Surprise Speaker Meeting!",
-      "summary": "7pm PST / 10pm EST - Last Friday every month",
-      "start": "2026-04-24T19:00:00",
-      "end": "2026-04-24T20:30:00",
+      "uid": "pir-women-beyond-sobriety-347fc6",
+      "title": "💃🏽 Women Beyond Sobriety",
+      "summary": "All female identifying people in recovery are welcome",
+      "start": "2023-07-13T10:00:00",
+      "end": "2023-07-13T11:00:00",
       "all_day": false,
       "timezone": "America/Los_Angeles",
-      "repeat": "FREQ=MONTHLY;BYDAY=-1FR",
+      "repeat": "FREQ=WEEKLY;BYDAY=TH",
       "where": "online",
       "online": true,
       "status": "confirmed",
-      "url": "https://psychedelicsinrecovery.github.io/calendar/e/pir-fellowship-of-the-spirit-surprise-speaker-meetin-45cb3f/",
-      "ics": "https://psychedelicsinrecovery.github.io/calendar/ics/pir-fellowship-of-the-spirit-surprise-speaker-meetin-45cb3f.ics",
+      "url": "https://psychedelicsinrecovery.github.io/calendar/e/pir-women-beyond-sobriety-347fc6/",
+      "ics": "https://psychedelicsinrecovery.github.io/calendar/ics/pir-women-beyond-sobriety-347fc6.ics",
       "ticketing_url": null,
       "next": [
         {
-          "start": "2026-12-26T03:00:00Z",
-          "end": "2026-12-26T04:30:00Z"
+          "start": "2026-12-31T18:00:00Z",
+          "end": "2026-12-31T19:00:00Z"
         },
         {
-          "start": "2027-01-30T03:00:00Z",
-          "end": "2027-01-30T04:30:00Z"
+          "start": "2027-01-07T18:00:00Z",
+          "end": "2027-01-07T19:00:00Z"
         },
         {
-          "start": "2027-02-27T03:00:00Z",
-          "end": "2027-02-27T04:30:00Z"
+          "start": "2027-01-14T18:00:00Z",
+          "end": "2027-01-14T19:00:00Z"
         },
         {
-          "start": "2027-03-27T02:00:00Z",
-          "end": "2027-03-27T03:30:00Z"
+          "start": "2027-01-21T18:00:00Z",
+          "end": "2027-01-21T19:00:00Z"
         },
         {
-          "start": "2027-05-01T02:00:00Z",
-          "end": "2027-05-01T03:30:00Z"
+          "start": "2027-01-28T18:00:00Z",
+          "end": "2027-01-28T19:00:00Z"
         },
         {
-          "start": "2027-05-29T02:00:00Z",
-          "end": "2027-05-29T03:30:00Z"
+          "start": "2027-02-04T18:00:00Z",
+          "end": "2027-02-04T19:00:00Z"
+        }
+      ]
+    },
+    {
+      "uid": "pir-pir-reykjavik-iceland-in-person-thursday-women-3dda7c",
+      "title": "🇮🇸 PIR® Reykjavik, Iceland [In-Person] (Thursday - Women)",
+      "summary": "A PIR® in-person meeting. Where it meets, and how, is on PIR's in-person meetings page.",
+      "start": "2026-12-10T18:30:00",
+      "end": "2026-12-10T19:30:00",
+      "all_day": false,
+      "timezone": "Atlantic/Reykjavik",
+      "repeat": "FREQ=WEEKLY;BYDAY=TH",
+      "where": "Reykjavik, Iceland",
+      "online": false,
+      "status": "confirmed",
+      "url": "https://psychedelicsinrecovery.github.io/calendar/e/pir-pir-reykjavik-iceland-in-person-thursday-women-3dda7c/",
+      "ics": "https://psychedelicsinrecovery.github.io/calendar/ics/pir-pir-reykjavik-iceland-in-person-thursday-women-3dda7c.ics",
+      "ticketing_url": null,
+      "next": [
+        {
+          "start": "2026-12-31T18:30:00Z",
+          "end": "2026-12-31T19:30:00Z"
+        },
+        {
+          "start": "2027-01-07T18:30:00Z",
+          "end": "2027-01-07T19:30:00Z"
+        },
+        {
+          "start": "2027-01-14T18:30:00Z",
+          "end": "2027-01-14T19:30:00Z"
+        },
+        {
+          "start": "2027-01-21T18:30:00Z",
+          "end": "2027-01-21T19:30:00Z"
+        },
+        {
+          "start": "2027-01-28T18:30:00Z",
+          "end": "2027-01-28T19:30:00Z"
+        },
+        {
+          "start": "2027-02-04T18:30:00Z",
+          "end": "2027-02-04T19:30:00Z"
+        }
+      ]
+    },
+    {
+      "uid": "pir-love-sexuality-relationships-403abd",
+      "title": "💞 Love, Sexuality & Relationships",
+      "summary": "A PIR® online meeting. How to join is on PIR's online meetings page.",
+      "start": "2023-07-13T16:30:00",
+      "end": "2023-07-13T17:30:00",
+      "all_day": false,
+      "timezone": "America/Los_Angeles",
+      "repeat": "FREQ=WEEKLY;BYDAY=TH",
+      "where": "online",
+      "online": true,
+      "status": "confirmed",
+      "url": "https://psychedelicsinrecovery.github.io/calendar/e/pir-love-sexuality-relationships-403abd/",
+      "ics": "https://psychedelicsinrecovery.github.io/calendar/ics/pir-love-sexuality-relationships-403abd.ics",
+      "ticketing_url": null,
+      "next": [
+        {
+          "start": "2027-01-01T00:30:00Z",
+          "end": "2027-01-01T01:30:00Z"
+        },
+        {
+          "start": "2027-01-08T00:30:00Z",
+          "end": "2027-01-08T01:30:00Z"
+        },
+        {
+          "start": "2027-01-15T00:30:00Z",
+          "end": "2027-01-15T01:30:00Z"
+        },
+        {
+          "start": "2027-01-22T00:30:00Z",
+          "end": "2027-01-22T01:30:00Z"
+        },
+        {
+          "start": "2027-01-29T00:30:00Z",
+          "end": "2027-01-29T01:30:00Z"
+        },
+        {
+          "start": "2027-02-05T00:30:00Z",
+          "end": "2027-02-05T01:30:00Z"
+        }
+      ]
+    },
+    {
+      "uid": "pir-liminal-lounge-research-lab-fd5a12",
+      "title": "🧪 Liminal Lounge/Research Lab",
+      "summary": "🧪 Liminal Lounge invites those working to abstain, or moderate, or use responsibly to share their experiences in recovery from addiction.",
+      "start": "2024-02-22T17:30:00",
+      "end": "2024-02-22T18:30:00",
+      "all_day": false,
+      "timezone": "America/Los_Angeles",
+      "repeat": "FREQ=WEEKLY;BYDAY=TH",
+      "where": "online",
+      "online": true,
+      "status": "confirmed",
+      "url": "https://psychedelicsinrecovery.github.io/calendar/e/pir-liminal-lounge-research-lab-fd5a12/",
+      "ics": "https://psychedelicsinrecovery.github.io/calendar/ics/pir-liminal-lounge-research-lab-fd5a12.ics",
+      "ticketing_url": null,
+      "next": [
+        {
+          "start": "2027-01-01T01:30:00Z",
+          "end": "2027-01-01T02:30:00Z"
+        },
+        {
+          "start": "2027-01-08T01:30:00Z",
+          "end": "2027-01-08T02:30:00Z"
+        },
+        {
+          "start": "2027-01-15T01:30:00Z",
+          "end": "2027-01-15T02:30:00Z"
+        },
+        {
+          "start": "2027-01-22T01:30:00Z",
+          "end": "2027-01-22T02:30:00Z"
+        },
+        {
+          "start": "2027-01-29T01:30:00Z",
+          "end": "2027-01-29T02:30:00Z"
+        },
+        {
+          "start": "2027-02-05T01:30:00Z",
+          "end": "2027-02-05T02:30:00Z"
+        }
+      ]
+    },
+    {
+      "uid": "pir-og-meeting-6263f8",
+      "title": "🐣 OG Meeting",
+      "summary": "A PIR® online meeting. How to join is on PIR's online meetings page.",
+      "start": "2023-07-13T18:30:00",
+      "end": "2023-07-13T19:30:00",
+      "all_day": false,
+      "timezone": "America/Los_Angeles",
+      "repeat": "FREQ=WEEKLY;BYDAY=TH",
+      "where": "online",
+      "online": true,
+      "status": "confirmed",
+      "url": "https://psychedelicsinrecovery.github.io/calendar/e/pir-og-meeting-6263f8/",
+      "ics": "https://psychedelicsinrecovery.github.io/calendar/ics/pir-og-meeting-6263f8.ics",
+      "ticketing_url": null,
+      "next": [
+        {
+          "start": "2027-01-01T02:30:00Z",
+          "end": "2027-01-01T03:30:00Z"
+        },
+        {
+          "start": "2027-01-08T02:30:00Z",
+          "end": "2027-01-08T03:30:00Z"
+        },
+        {
+          "start": "2027-01-15T02:30:00Z",
+          "end": "2027-01-15T03:30:00Z"
+        },
+        {
+          "start": "2027-01-22T02:30:00Z",
+          "end": "2027-01-22T03:30:00Z"
+        },
+        {
+          "start": "2027-01-29T02:30:00Z",
+          "end": "2027-01-29T03:30:00Z"
+        },
+        {
+          "start": "2027-02-05T02:30:00Z",
+          "end": "2027-02-05T03:30:00Z"
+        }
+      ]
+    },
+    {
+      "uid": "pir-glasgow-hybrid-meeting-1a21d6",
+      "title": "🏴󠁧󠁢󠁳󠁣󠁴󠁿 Glasgow 🌍Hybrid🌐 Meeting",
+      "summary": "Hybrid PIR® Meeting — join us in person 🌍 -OR- online 🌐 via Zoom",
+      "start": "2026-11-20T18:00:00",
+      "end": "2026-11-20T19:30:00",
+      "all_day": false,
+      "timezone": "Europe/London",
+      "repeat": "FREQ=WEEKLY;BYDAY=FR",
+      "where": "Glasgow, and online",
+      "online": false,
+      "status": "confirmed",
+      "url": "https://psychedelicsinrecovery.github.io/calendar/e/pir-glasgow-hybrid-meeting-1a21d6/",
+      "ics": "https://psychedelicsinrecovery.github.io/calendar/ics/pir-glasgow-hybrid-meeting-1a21d6.ics",
+      "ticketing_url": null,
+      "next": [
+        {
+          "start": "2027-01-01T18:00:00Z",
+          "end": "2027-01-01T19:30:00Z"
+        },
+        {
+          "start": "2027-01-08T18:00:00Z",
+          "end": "2027-01-08T19:30:00Z"
+        },
+        {
+          "start": "2027-01-15T18:00:00Z",
+          "end": "2027-01-15T19:30:00Z"
+        },
+        {
+          "start": "2027-01-22T18:00:00Z",
+          "end": "2027-01-22T19:30:00Z"
+        },
+        {
+          "start": "2027-01-29T18:00:00Z",
+          "end": "2027-01-29T19:30:00Z"
+        },
+        {
+          "start": "2027-02-05T18:00:00Z",
+          "end": "2027-02-05T19:30:00Z"
+        }
+      ]
+    },
+    {
+      "uid": "pir-11th-step-mysticism-mtg-5ab312",
+      "title": "🧙 11th Step Mysticism Mtg",
+      "summary": "A PIR® online meeting. How to join is on PIR's online meetings page.",
+      "start": "2023-07-14T10:30:00",
+      "end": "2023-07-14T11:30:00",
+      "all_day": false,
+      "timezone": "America/Los_Angeles",
+      "repeat": "FREQ=WEEKLY;BYDAY=FR",
+      "where": "online",
+      "online": true,
+      "status": "confirmed",
+      "url": "https://psychedelicsinrecovery.github.io/calendar/e/pir-11th-step-mysticism-mtg-5ab312/",
+      "ics": "https://psychedelicsinrecovery.github.io/calendar/ics/pir-11th-step-mysticism-mtg-5ab312.ics",
+      "ticketing_url": null,
+      "next": [
+        {
+          "start": "2027-01-01T18:30:00Z",
+          "end": "2027-01-01T19:30:00Z"
+        },
+        {
+          "start": "2027-01-08T18:30:00Z",
+          "end": "2027-01-08T19:30:00Z"
+        },
+        {
+          "start": "2027-01-15T18:30:00Z",
+          "end": "2027-01-15T19:30:00Z"
+        },
+        {
+          "start": "2027-01-22T18:30:00Z",
+          "end": "2027-01-22T19:30:00Z"
+        },
+        {
+          "start": "2027-01-29T18:30:00Z",
+          "end": "2027-01-29T19:30:00Z"
+        },
+        {
+          "start": "2027-02-05T18:30:00Z",
+          "end": "2027-02-05T19:30:00Z"
         }
       ]
     },
@@ -2029,6 +1105,132 @@
       ]
     },
     {
+      "uid": "pir-pir-austin-tx-in-person-friday-6-30-7-30-pm-ct-c-c89d6e",
+      "title": "🦇 PIR® Austin, TX [In-Person] (Friday 6:30-7:30 pm CT) [caution: location TBA weekly]",
+      "summary": "Meeting time: 6:30-7:30 pm Austin local (CT) - same instant as 4:30-5:30 pm Pacific.",
+      "start": "2026-12-11T18:30:00",
+      "end": "2026-12-11T19:30:00",
+      "all_day": false,
+      "timezone": "America/Chicago",
+      "repeat": "FREQ=WEEKLY;BYDAY=FR",
+      "where": "Austin, TX",
+      "online": false,
+      "status": "confirmed",
+      "url": "https://psychedelicsinrecovery.github.io/calendar/e/pir-pir-austin-tx-in-person-friday-6-30-7-30-pm-ct-c-c89d6e/",
+      "ics": "https://psychedelicsinrecovery.github.io/calendar/ics/pir-pir-austin-tx-in-person-friday-6-30-7-30-pm-ct-c-c89d6e.ics",
+      "ticketing_url": null,
+      "next": [
+        {
+          "start": "2027-01-02T00:30:00Z",
+          "end": "2027-01-02T01:30:00Z"
+        },
+        {
+          "start": "2027-01-09T00:30:00Z",
+          "end": "2027-01-09T01:30:00Z"
+        },
+        {
+          "start": "2027-01-16T00:30:00Z",
+          "end": "2027-01-16T01:30:00Z"
+        },
+        {
+          "start": "2027-01-23T00:30:00Z",
+          "end": "2027-01-23T01:30:00Z"
+        },
+        {
+          "start": "2027-01-30T00:30:00Z",
+          "end": "2027-01-30T01:30:00Z"
+        },
+        {
+          "start": "2027-02-06T00:30:00Z",
+          "end": "2027-02-06T01:30:00Z"
+        }
+      ]
+    },
+    {
+      "uid": "pir-friday-night-topic-discussion-402b15",
+      "title": "💬 Friday Night Topic/Discussion",
+      "summary": "Great for newcomers!",
+      "start": "2023-07-14T17:00:00",
+      "end": "2023-07-14T18:00:00",
+      "all_day": false,
+      "timezone": "America/Los_Angeles",
+      "repeat": "FREQ=WEEKLY;BYDAY=FR",
+      "where": "online",
+      "online": true,
+      "status": "confirmed",
+      "url": "https://psychedelicsinrecovery.github.io/calendar/e/pir-friday-night-topic-discussion-402b15/",
+      "ics": "https://psychedelicsinrecovery.github.io/calendar/ics/pir-friday-night-topic-discussion-402b15.ics",
+      "ticketing_url": null,
+      "next": [
+        {
+          "start": "2027-01-02T01:00:00Z",
+          "end": "2027-01-02T02:00:00Z"
+        },
+        {
+          "start": "2027-01-09T01:00:00Z",
+          "end": "2027-01-09T02:00:00Z"
+        },
+        {
+          "start": "2027-01-16T01:00:00Z",
+          "end": "2027-01-16T02:00:00Z"
+        },
+        {
+          "start": "2027-01-23T01:00:00Z",
+          "end": "2027-01-23T02:00:00Z"
+        },
+        {
+          "start": "2027-01-30T01:00:00Z",
+          "end": "2027-01-30T02:00:00Z"
+        },
+        {
+          "start": "2027-02-06T01:00:00Z",
+          "end": "2027-02-06T02:00:00Z"
+        }
+      ]
+    },
+    {
+      "uid": "pir-paused-salt-lake-city-in-person-meeting-zoom-on-8e2e48",
+      "title": "⏸️ PAUSED: 🧂 Salt Lake City 🌍 In-Person Meeting (Zoom on hold)",
+      "summary": "⏸️ PAUSED FOR NOW: This group meets in person only for now - Suite #205. The Zoom/virtual option below is ON HOLD and kept here so it can resume, not deleted.",
+      "start": "2026-10-16T19:00:00",
+      "end": "2026-10-16T20:00:00",
+      "all_day": false,
+      "timezone": "America/Denver",
+      "repeat": "FREQ=WEEKLY;BYDAY=FR",
+      "where": "Salt Lake City, UT, and online",
+      "online": false,
+      "status": "confirmed",
+      "url": "https://psychedelicsinrecovery.github.io/calendar/e/pir-paused-salt-lake-city-in-person-meeting-zoom-on-8e2e48/",
+      "ics": "https://psychedelicsinrecovery.github.io/calendar/ics/pir-paused-salt-lake-city-in-person-meeting-zoom-on-8e2e48.ics",
+      "ticketing_url": null,
+      "next": [
+        {
+          "start": "2027-01-02T02:00:00Z",
+          "end": "2027-01-02T03:00:00Z"
+        },
+        {
+          "start": "2027-01-09T02:00:00Z",
+          "end": "2027-01-09T03:00:00Z"
+        },
+        {
+          "start": "2027-01-16T02:00:00Z",
+          "end": "2027-01-16T03:00:00Z"
+        },
+        {
+          "start": "2027-01-23T02:00:00Z",
+          "end": "2027-01-23T03:00:00Z"
+        },
+        {
+          "start": "2027-01-30T02:00:00Z",
+          "end": "2027-01-30T03:00:00Z"
+        },
+        {
+          "start": "2027-02-06T02:00:00Z",
+          "end": "2027-02-06T03:00:00Z"
+        }
+      ]
+    },
+    {
       "uid": "pir-san-francisco-hybrid-meeting-502d8a",
       "title": "🌉 San Francisco 🌍Hybrid🌐 Meeting",
       "summary": "Hybrid PIR® Meeting — join us in person 🌍 -OR- online 🌐 via Zoom",
@@ -2071,6 +1273,90 @@
       ]
     },
     {
+      "uid": "pir-morning-live-1ff422",
+      "title": "⛅️ Morning Live",
+      "summary": "Good for Beginners!",
+      "start": "2024-08-31T07:00:00",
+      "end": "2024-08-31T08:00:00",
+      "all_day": false,
+      "timezone": "America/Los_Angeles",
+      "repeat": "FREQ=WEEKLY;BYDAY=SA",
+      "where": "online",
+      "online": true,
+      "status": "confirmed",
+      "url": "https://psychedelicsinrecovery.github.io/calendar/e/pir-morning-live-1ff422/",
+      "ics": "https://psychedelicsinrecovery.github.io/calendar/ics/pir-morning-live-1ff422.ics",
+      "ticketing_url": null,
+      "next": [
+        {
+          "start": "2027-01-02T15:00:00Z",
+          "end": "2027-01-02T16:00:00Z"
+        },
+        {
+          "start": "2027-01-09T15:00:00Z",
+          "end": "2027-01-09T16:00:00Z"
+        },
+        {
+          "start": "2027-01-16T15:00:00Z",
+          "end": "2027-01-16T16:00:00Z"
+        },
+        {
+          "start": "2027-01-23T15:00:00Z",
+          "end": "2027-01-23T16:00:00Z"
+        },
+        {
+          "start": "2027-01-30T15:00:00Z",
+          "end": "2027-01-30T16:00:00Z"
+        },
+        {
+          "start": "2027-02-06T15:00:00Z",
+          "end": "2027-02-06T16:00:00Z"
+        }
+      ]
+    },
+    {
+      "uid": "pir-pir-nashville-goodlettsville-tn-in-person-259db1",
+      "title": "🎸 PIR® Nashville/Goodlettsville, TN [In-Person]",
+      "summary": "A PIR® in-person meeting. Where it meets, and how, is on PIR's in-person meetings page.",
+      "start": "2026-12-12T10:30:00",
+      "end": "2026-12-12T12:00:00",
+      "all_day": false,
+      "timezone": "America/Chicago",
+      "repeat": "FREQ=WEEKLY;BYDAY=SA",
+      "where": "Nashville/Goodlettsville, TN",
+      "online": false,
+      "status": "confirmed",
+      "url": "https://psychedelicsinrecovery.github.io/calendar/e/pir-pir-nashville-goodlettsville-tn-in-person-259db1/",
+      "ics": "https://psychedelicsinrecovery.github.io/calendar/ics/pir-pir-nashville-goodlettsville-tn-in-person-259db1.ics",
+      "ticketing_url": null,
+      "next": [
+        {
+          "start": "2027-01-02T16:30:00Z",
+          "end": "2027-01-02T18:00:00Z"
+        },
+        {
+          "start": "2027-01-09T16:30:00Z",
+          "end": "2027-01-09T18:00:00Z"
+        },
+        {
+          "start": "2027-01-16T16:30:00Z",
+          "end": "2027-01-16T18:00:00Z"
+        },
+        {
+          "start": "2027-01-23T16:30:00Z",
+          "end": "2027-01-23T18:00:00Z"
+        },
+        {
+          "start": "2027-01-30T16:30:00Z",
+          "end": "2027-01-30T18:00:00Z"
+        },
+        {
+          "start": "2027-02-06T16:30:00Z",
+          "end": "2027-02-06T18:00:00Z"
+        }
+      ]
+    },
+    {
       "uid": "pir-pr-committee-1st-saturday-of-the-month-fcaf5a",
       "title": "🤝 PR Committee - 1st Saturday of the month",
       "summary": "🤝 PR Committee Mtg - 1st Saturday of the month at 8:30am PST / 11:30am EST / 1:30pm BST",
@@ -2109,6 +1395,552 @@
         {
           "start": "2027-06-05T15:30:00Z",
           "end": "2027-06-05T16:30:00Z"
+        }
+      ]
+    },
+    {
+      "uid": "pir-underearners-anonymous-22ba06",
+      "title": "🤑 Underearners Anonymous",
+      "summary": "A PIR® online meeting. How to join is on PIR's online meetings page.",
+      "start": "2026-04-25T10:30:00",
+      "end": "2026-04-25T11:30:00",
+      "all_day": false,
+      "timezone": "America/Los_Angeles",
+      "repeat": "FREQ=WEEKLY;BYDAY=SA",
+      "where": "online",
+      "online": true,
+      "status": "confirmed",
+      "url": "https://psychedelicsinrecovery.github.io/calendar/e/pir-underearners-anonymous-22ba06/",
+      "ics": "https://psychedelicsinrecovery.github.io/calendar/ics/pir-underearners-anonymous-22ba06.ics",
+      "ticketing_url": null,
+      "next": [
+        {
+          "start": "2027-01-02T18:30:00Z",
+          "end": "2027-01-02T19:30:00Z"
+        },
+        {
+          "start": "2027-01-09T18:30:00Z",
+          "end": "2027-01-09T19:30:00Z"
+        },
+        {
+          "start": "2027-01-16T18:30:00Z",
+          "end": "2027-01-16T19:30:00Z"
+        },
+        {
+          "start": "2027-01-23T18:30:00Z",
+          "end": "2027-01-23T19:30:00Z"
+        },
+        {
+          "start": "2027-01-30T18:30:00Z",
+          "end": "2027-01-30T19:30:00Z"
+        },
+        {
+          "start": "2027-02-06T18:30:00Z",
+          "end": "2027-02-06T19:30:00Z"
+        }
+      ]
+    },
+    {
+      "uid": "pir-symphony-of-selves-womxyn-s-mtg-08d950",
+      "title": "🎼 Symphony of Selves Womxyn's Mtg",
+      "summary": "A PIR® online meeting. How to join is on PIR's online meetings page.",
+      "start": "2023-07-08T12:00:00",
+      "end": "2023-07-08T13:00:00",
+      "all_day": false,
+      "timezone": "America/Los_Angeles",
+      "repeat": "FREQ=WEEKLY;BYDAY=SA",
+      "where": "online",
+      "online": true,
+      "status": "confirmed",
+      "url": "https://psychedelicsinrecovery.github.io/calendar/e/pir-symphony-of-selves-womxyn-s-mtg-08d950/",
+      "ics": "https://psychedelicsinrecovery.github.io/calendar/ics/pir-symphony-of-selves-womxyn-s-mtg-08d950.ics",
+      "ticketing_url": null,
+      "next": [
+        {
+          "start": "2027-01-02T20:00:00Z",
+          "end": "2027-01-02T21:00:00Z"
+        },
+        {
+          "start": "2027-01-09T20:00:00Z",
+          "end": "2027-01-09T21:00:00Z"
+        },
+        {
+          "start": "2027-01-16T20:00:00Z",
+          "end": "2027-01-16T21:00:00Z"
+        },
+        {
+          "start": "2027-01-23T20:00:00Z",
+          "end": "2027-01-23T21:00:00Z"
+        },
+        {
+          "start": "2027-01-30T20:00:00Z",
+          "end": "2027-01-30T21:00:00Z"
+        },
+        {
+          "start": "2027-02-06T20:00:00Z",
+          "end": "2027-02-06T21:00:00Z"
+        }
+      ]
+    },
+    {
+      "uid": "pir-ramen-48bb95",
+      "title": "🍜 Ramen",
+      "summary": "A PIR® online meeting. How to join is on PIR's online meetings page.",
+      "start": "2024-08-31T16:00:00",
+      "end": "2024-08-31T17:00:00",
+      "all_day": false,
+      "timezone": "America/Los_Angeles",
+      "repeat": "FREQ=WEEKLY;BYDAY=SA",
+      "where": "online",
+      "online": true,
+      "status": "confirmed",
+      "url": "https://psychedelicsinrecovery.github.io/calendar/e/pir-ramen-48bb95/",
+      "ics": "https://psychedelicsinrecovery.github.io/calendar/ics/pir-ramen-48bb95.ics",
+      "ticketing_url": null,
+      "next": [
+        {
+          "start": "2027-01-03T00:00:00Z",
+          "end": "2027-01-03T01:00:00Z"
+        },
+        {
+          "start": "2027-01-10T00:00:00Z",
+          "end": "2027-01-10T01:00:00Z"
+        },
+        {
+          "start": "2027-01-17T00:00:00Z",
+          "end": "2027-01-17T01:00:00Z"
+        },
+        {
+          "start": "2027-01-24T00:00:00Z",
+          "end": "2027-01-24T01:00:00Z"
+        },
+        {
+          "start": "2027-01-31T00:00:00Z",
+          "end": "2027-01-31T01:00:00Z"
+        },
+        {
+          "start": "2027-02-07T00:00:00Z",
+          "end": "2027-02-07T01:00:00Z"
+        }
+      ]
+    },
+    {
+      "uid": "pir-pir-provo-ut-in-person-8e4484",
+      "title": "🎿 PIR® Provo, UT [In-Person]",
+      "summary": "A PIR® in-person meeting. Where it meets, and how, is on PIR's in-person meetings page.",
+      "start": "2026-12-12T18:30:00",
+      "end": "2026-12-12T19:30:00",
+      "all_day": false,
+      "timezone": "America/Denver",
+      "repeat": "FREQ=WEEKLY;BYDAY=SA",
+      "where": "Provo, UT",
+      "online": false,
+      "status": "confirmed",
+      "url": "https://psychedelicsinrecovery.github.io/calendar/e/pir-pir-provo-ut-in-person-8e4484/",
+      "ics": "https://psychedelicsinrecovery.github.io/calendar/ics/pir-pir-provo-ut-in-person-8e4484.ics",
+      "ticketing_url": null,
+      "next": [
+        {
+          "start": "2027-01-03T01:30:00Z",
+          "end": "2027-01-03T02:30:00Z"
+        },
+        {
+          "start": "2027-01-10T01:30:00Z",
+          "end": "2027-01-10T02:30:00Z"
+        },
+        {
+          "start": "2027-01-17T01:30:00Z",
+          "end": "2027-01-17T02:30:00Z"
+        },
+        {
+          "start": "2027-01-24T01:30:00Z",
+          "end": "2027-01-24T02:30:00Z"
+        },
+        {
+          "start": "2027-01-31T01:30:00Z",
+          "end": "2027-01-31T02:30:00Z"
+        },
+        {
+          "start": "2027-02-07T01:30:00Z",
+          "end": "2027-02-07T02:30:00Z"
+        }
+      ]
+    },
+    {
+      "uid": "pir-men-s-meeting-eb6821",
+      "title": "👨‍🎨 Men's Meeting",
+      "summary": "A PIR® online meeting. How to join is on PIR's online meetings page.",
+      "start": "2023-07-08T18:00:00",
+      "end": "2023-07-08T19:00:00",
+      "all_day": false,
+      "timezone": "America/Los_Angeles",
+      "repeat": "FREQ=WEEKLY;BYDAY=SA",
+      "where": "online",
+      "online": true,
+      "status": "confirmed",
+      "url": "https://psychedelicsinrecovery.github.io/calendar/e/pir-men-s-meeting-eb6821/",
+      "ics": "https://psychedelicsinrecovery.github.io/calendar/ics/pir-men-s-meeting-eb6821.ics",
+      "ticketing_url": null,
+      "next": [
+        {
+          "start": "2027-01-03T02:00:00Z",
+          "end": "2027-01-03T03:00:00Z"
+        },
+        {
+          "start": "2027-01-10T02:00:00Z",
+          "end": "2027-01-10T03:00:00Z"
+        },
+        {
+          "start": "2027-01-17T02:00:00Z",
+          "end": "2027-01-17T03:00:00Z"
+        },
+        {
+          "start": "2027-01-24T02:00:00Z",
+          "end": "2027-01-24T03:00:00Z"
+        },
+        {
+          "start": "2027-01-31T02:00:00Z",
+          "end": "2027-01-31T03:00:00Z"
+        },
+        {
+          "start": "2027-02-07T02:00:00Z",
+          "end": "2027-02-07T03:00:00Z"
+        }
+      ]
+    },
+    {
+      "uid": "pir-pir-edinburgh-uk-in-person-8046c8",
+      "title": "🏴󠁧󠁢󠁳󠁣󠁴󠁿 PIR® Edinburgh, UK [In-Person]",
+      "summary": "A PIR® in-person meeting. Where it meets, and how, is on PIR's in-person meetings page.",
+      "start": "2026-12-06T15:00:00",
+      "end": "2026-12-06T16:00:00",
+      "all_day": false,
+      "timezone": "Europe/London",
+      "repeat": "FREQ=WEEKLY;BYDAY=SU",
+      "where": "Edinburgh, UK",
+      "online": false,
+      "status": "confirmed",
+      "url": "https://psychedelicsinrecovery.github.io/calendar/e/pir-pir-edinburgh-uk-in-person-8046c8/",
+      "ics": "https://psychedelicsinrecovery.github.io/calendar/ics/pir-pir-edinburgh-uk-in-person-8046c8.ics",
+      "ticketing_url": null,
+      "next": [
+        {
+          "start": "2027-01-03T15:00:00Z",
+          "end": "2027-01-03T16:00:00Z"
+        },
+        {
+          "start": "2027-01-10T15:00:00Z",
+          "end": "2027-01-10T16:00:00Z"
+        },
+        {
+          "start": "2027-01-17T15:00:00Z",
+          "end": "2027-01-17T16:00:00Z"
+        },
+        {
+          "start": "2027-01-24T15:00:00Z",
+          "end": "2027-01-24T16:00:00Z"
+        },
+        {
+          "start": "2027-01-31T15:00:00Z",
+          "end": "2027-01-31T16:00:00Z"
+        },
+        {
+          "start": "2027-02-07T15:00:00Z",
+          "end": "2027-02-07T16:00:00Z"
+        }
+      ]
+    },
+    {
+      "uid": "pir-big-book-study-ae0c19",
+      "title": "📖 Big Book Study",
+      "summary": "A PIR® online meeting. How to join is on PIR's online meetings page.",
+      "start": "2023-07-09T08:00:00",
+      "end": "2023-07-09T09:00:00",
+      "all_day": false,
+      "timezone": "America/Los_Angeles",
+      "repeat": "FREQ=WEEKLY;BYDAY=SU",
+      "where": "online",
+      "online": true,
+      "status": "confirmed",
+      "url": "https://psychedelicsinrecovery.github.io/calendar/e/pir-big-book-study-ae0c19/",
+      "ics": "https://psychedelicsinrecovery.github.io/calendar/ics/pir-big-book-study-ae0c19.ics",
+      "ticketing_url": null,
+      "next": [
+        {
+          "start": "2027-01-03T16:00:00Z",
+          "end": "2027-01-03T17:00:00Z"
+        },
+        {
+          "start": "2027-01-10T16:00:00Z",
+          "end": "2027-01-10T17:00:00Z"
+        },
+        {
+          "start": "2027-01-17T16:00:00Z",
+          "end": "2027-01-17T17:00:00Z"
+        },
+        {
+          "start": "2027-01-24T16:00:00Z",
+          "end": "2027-01-24T17:00:00Z"
+        },
+        {
+          "start": "2027-01-31T16:00:00Z",
+          "end": "2027-01-31T17:00:00Z"
+        },
+        {
+          "start": "2027-02-07T16:00:00Z",
+          "end": "2027-02-07T17:00:00Z"
+        }
+      ]
+    },
+    {
+      "uid": "pir-detach-with-love-bf9778",
+      "title": "❤️‍🩹 Detach with Love",
+      "summary": "A PIR® online meeting. How to join is on PIR's online meetings page.",
+      "start": "2023-07-09T10:00:00",
+      "end": "2023-07-09T11:00:00",
+      "all_day": false,
+      "timezone": "America/Los_Angeles",
+      "repeat": "FREQ=WEEKLY;BYDAY=SU",
+      "where": "online",
+      "online": true,
+      "status": "confirmed",
+      "url": "https://psychedelicsinrecovery.github.io/calendar/e/pir-detach-with-love-bf9778/",
+      "ics": "https://psychedelicsinrecovery.github.io/calendar/ics/pir-detach-with-love-bf9778.ics",
+      "ticketing_url": null,
+      "next": [
+        {
+          "start": "2027-01-03T18:00:00Z",
+          "end": "2027-01-03T19:00:00Z"
+        },
+        {
+          "start": "2027-01-10T18:00:00Z",
+          "end": "2027-01-10T19:00:00Z"
+        },
+        {
+          "start": "2027-01-17T18:00:00Z",
+          "end": "2027-01-17T19:00:00Z"
+        },
+        {
+          "start": "2027-01-24T18:00:00Z",
+          "end": "2027-01-24T19:00:00Z"
+        },
+        {
+          "start": "2027-01-31T18:00:00Z",
+          "end": "2027-01-31T19:00:00Z"
+        },
+        {
+          "start": "2027-02-07T18:00:00Z",
+          "end": "2027-02-07T19:00:00Z"
+        }
+      ]
+    },
+    {
+      "uid": "pir-pir-francophone-french-speaking-meeting-2dae24",
+      "title": "🇫🇷 PIR Francophone (French-Speaking) Meeting",
+      "summary": "French-Speaking PIR® Meeting — Sundays",
+      "start": "2026-11-29T19:00:00",
+      "end": "2026-11-29T20:00:00",
+      "all_day": false,
+      "timezone": "Europe/London",
+      "repeat": "FREQ=WEEKLY;BYDAY=SU",
+      "where": "online",
+      "online": true,
+      "status": "confirmed",
+      "url": "https://psychedelicsinrecovery.github.io/calendar/e/pir-pir-francophone-french-speaking-meeting-2dae24/",
+      "ics": "https://psychedelicsinrecovery.github.io/calendar/ics/pir-pir-francophone-french-speaking-meeting-2dae24.ics",
+      "ticketing_url": null,
+      "next": [
+        {
+          "start": "2027-01-03T19:00:00Z",
+          "end": "2027-01-03T20:00:00Z"
+        },
+        {
+          "start": "2027-01-10T19:00:00Z",
+          "end": "2027-01-10T20:00:00Z"
+        },
+        {
+          "start": "2027-01-17T19:00:00Z",
+          "end": "2027-01-17T20:00:00Z"
+        },
+        {
+          "start": "2027-01-24T19:00:00Z",
+          "end": "2027-01-24T20:00:00Z"
+        },
+        {
+          "start": "2027-01-31T19:00:00Z",
+          "end": "2027-01-31T20:00:00Z"
+        },
+        {
+          "start": "2027-02-07T19:00:00Z",
+          "end": "2027-02-07T20:00:00Z"
+        }
+      ]
+    },
+    {
+      "uid": "pir-bipoc-meeting-fffe8a",
+      "title": "🎨 BIPOC ✊🏾 Meeting",
+      "summary": "This is a closed meeting for those for those identifying as Black, Brown, Indigenous and People of Color",
+      "start": "2023-07-09T15:30:00",
+      "end": "2023-07-09T16:30:00",
+      "all_day": false,
+      "timezone": "America/Los_Angeles",
+      "repeat": "FREQ=WEEKLY;BYDAY=SU",
+      "where": "online",
+      "online": true,
+      "status": "confirmed",
+      "url": "https://psychedelicsinrecovery.github.io/calendar/e/pir-bipoc-meeting-fffe8a/",
+      "ics": "https://psychedelicsinrecovery.github.io/calendar/ics/pir-bipoc-meeting-fffe8a.ics",
+      "ticketing_url": null,
+      "next": [
+        {
+          "start": "2027-01-03T23:30:00Z",
+          "end": "2027-01-04T00:30:00Z"
+        },
+        {
+          "start": "2027-01-10T23:30:00Z",
+          "end": "2027-01-11T00:30:00Z"
+        },
+        {
+          "start": "2027-01-17T23:30:00Z",
+          "end": "2027-01-18T00:30:00Z"
+        },
+        {
+          "start": "2027-01-24T23:30:00Z",
+          "end": "2027-01-25T00:30:00Z"
+        },
+        {
+          "start": "2027-01-31T23:30:00Z",
+          "end": "2027-02-01T00:30:00Z"
+        },
+        {
+          "start": "2027-02-07T23:30:00Z",
+          "end": "2027-02-08T00:30:00Z"
+        }
+      ]
+    },
+    {
+      "uid": "pir-pir-dallas-tx-in-person-52797b",
+      "title": "🤠 PIR® Dallas, TX [In-Person]",
+      "summary": "A PIR® in-person meeting. Where it meets, and how, is on PIR's in-person meetings page.",
+      "start": "2026-12-06T18:00:00",
+      "end": "2026-12-06T19:00:00",
+      "all_day": false,
+      "timezone": "America/Chicago",
+      "repeat": "FREQ=WEEKLY;BYDAY=SU",
+      "where": "Dallas, TX",
+      "online": false,
+      "status": "confirmed",
+      "url": "https://psychedelicsinrecovery.github.io/calendar/e/pir-pir-dallas-tx-in-person-52797b/",
+      "ics": "https://psychedelicsinrecovery.github.io/calendar/ics/pir-pir-dallas-tx-in-person-52797b.ics",
+      "ticketing_url": null,
+      "next": [
+        {
+          "start": "2027-01-04T00:00:00Z",
+          "end": "2027-01-04T01:00:00Z"
+        },
+        {
+          "start": "2027-01-11T00:00:00Z",
+          "end": "2027-01-11T01:00:00Z"
+        },
+        {
+          "start": "2027-01-18T00:00:00Z",
+          "end": "2027-01-18T01:00:00Z"
+        },
+        {
+          "start": "2027-01-25T00:00:00Z",
+          "end": "2027-01-25T01:00:00Z"
+        },
+        {
+          "start": "2027-02-01T00:00:00Z",
+          "end": "2027-02-01T01:00:00Z"
+        },
+        {
+          "start": "2027-02-08T00:00:00Z",
+          "end": "2027-02-08T01:00:00Z"
+        }
+      ]
+    },
+    {
+      "uid": "pir-integration-df2669",
+      "title": "🧩 Integration",
+      "summary": "A PIR® online meeting. How to join is on PIR's online meetings page.",
+      "start": "2023-07-09T17:00:00",
+      "end": "2023-07-09T18:15:00",
+      "all_day": false,
+      "timezone": "America/Los_Angeles",
+      "repeat": "FREQ=WEEKLY;BYDAY=SU",
+      "where": "online",
+      "online": true,
+      "status": "confirmed",
+      "url": "https://psychedelicsinrecovery.github.io/calendar/e/pir-integration-df2669/",
+      "ics": "https://psychedelicsinrecovery.github.io/calendar/ics/pir-integration-df2669.ics",
+      "ticketing_url": null,
+      "next": [
+        {
+          "start": "2027-01-04T01:00:00Z",
+          "end": "2027-01-04T02:15:00Z"
+        },
+        {
+          "start": "2027-01-11T01:00:00Z",
+          "end": "2027-01-11T02:15:00Z"
+        },
+        {
+          "start": "2027-01-18T01:00:00Z",
+          "end": "2027-01-18T02:15:00Z"
+        },
+        {
+          "start": "2027-01-25T01:00:00Z",
+          "end": "2027-01-25T02:15:00Z"
+        },
+        {
+          "start": "2027-02-01T01:00:00Z",
+          "end": "2027-02-01T02:15:00Z"
+        },
+        {
+          "start": "2027-02-08T01:00:00Z",
+          "end": "2027-02-08T02:15:00Z"
+        }
+      ]
+    },
+    {
+      "uid": "pir-conscious-contact-meditation-a096d4",
+      "title": "🧘🏽‍♂️ Conscious Contact Meditation",
+      "summary": "A PIR® online meeting. How to join is on PIR's online meetings page.",
+      "start": "2023-07-10T06:00:00",
+      "end": "2023-07-10T07:00:00",
+      "all_day": false,
+      "timezone": "America/Los_Angeles",
+      "repeat": "FREQ=WEEKLY;BYDAY=MO",
+      "where": "online",
+      "online": true,
+      "status": "confirmed",
+      "url": "https://psychedelicsinrecovery.github.io/calendar/e/pir-conscious-contact-meditation-a096d4/",
+      "ics": "https://psychedelicsinrecovery.github.io/calendar/ics/pir-conscious-contact-meditation-a096d4.ics",
+      "ticketing_url": null,
+      "next": [
+        {
+          "start": "2027-01-04T14:00:00Z",
+          "end": "2027-01-04T15:00:00Z"
+        },
+        {
+          "start": "2027-01-11T14:00:00Z",
+          "end": "2027-01-11T15:00:00Z"
+        },
+        {
+          "start": "2027-01-18T14:00:00Z",
+          "end": "2027-01-18T15:00:00Z"
+        },
+        {
+          "start": "2027-01-25T14:00:00Z",
+          "end": "2027-01-25T15:00:00Z"
+        },
+        {
+          "start": "2027-02-01T14:00:00Z",
+          "end": "2027-02-01T15:00:00Z"
+        },
+        {
+          "start": "2027-02-08T14:00:00Z",
+          "end": "2027-02-08T15:00:00Z"
         }
       ]
     },
@@ -2197,6 +2029,48 @@
       ]
     },
     {
+      "uid": "pir-pir-charlotte-nc-in-person-223000",
+      "title": "👑 PIR® Charlotte, NC [In-Person]",
+      "summary": "A PIR® in-person meeting. Where it meets, and how, is on PIR's in-person meetings page.",
+      "start": "2026-12-09T19:00:00",
+      "end": "2026-12-09T20:00:00",
+      "all_day": false,
+      "timezone": "America/New_York",
+      "repeat": "FREQ=WEEKLY;INTERVAL=2;BYDAY=WE",
+      "where": "Charlotte, NC",
+      "online": false,
+      "status": "confirmed",
+      "url": "https://psychedelicsinrecovery.github.io/calendar/e/pir-pir-charlotte-nc-in-person-223000/",
+      "ics": "https://psychedelicsinrecovery.github.io/calendar/ics/pir-pir-charlotte-nc-in-person-223000.ics",
+      "ticketing_url": null,
+      "next": [
+        {
+          "start": "2027-01-07T00:00:00Z",
+          "end": "2027-01-07T01:00:00Z"
+        },
+        {
+          "start": "2027-01-21T00:00:00Z",
+          "end": "2027-01-21T01:00:00Z"
+        },
+        {
+          "start": "2027-02-04T00:00:00Z",
+          "end": "2027-02-04T01:00:00Z"
+        },
+        {
+          "start": "2027-02-18T00:00:00Z",
+          "end": "2027-02-18T01:00:00Z"
+        },
+        {
+          "start": "2027-03-04T00:00:00Z",
+          "end": "2027-03-04T01:00:00Z"
+        },
+        {
+          "start": "2027-03-17T23:00:00Z",
+          "end": "2027-03-18T00:00:00Z"
+        }
+      ]
+    },
+    {
       "uid": "pir-literature-committee-2nd-tuesday-of-the-month-804b9b",
       "title": "🖨 Literature Committee - 2nd Tuesday of the month",
       "summary": "A PIR® service meeting. How to take part is on PIR's service calendar page.",
@@ -2235,6 +2109,132 @@
         {
           "start": "2027-06-09T00:00:00Z",
           "end": "2027-06-09T01:00:00Z"
+        }
+      ]
+    },
+    {
+      "uid": "pir-pir-ann-arbor-mi-in-person-3rd-friday-78b24f",
+      "title": "🎓 PIR® Ann Arbor, MI [In-Person] (3rd Friday)",
+      "summary": "A PIR® in-person meeting. Where it meets, and how, is on PIR's in-person meetings page.",
+      "start": "2026-12-18T18:30:00",
+      "end": "2026-12-18T19:30:00",
+      "all_day": false,
+      "timezone": "America/New_York",
+      "repeat": "FREQ=MONTHLY;BYDAY=3FR",
+      "where": "Ann Arbor, MI",
+      "online": false,
+      "status": "confirmed",
+      "url": "https://psychedelicsinrecovery.github.io/calendar/e/pir-pir-ann-arbor-mi-in-person-3rd-friday-78b24f/",
+      "ics": "https://psychedelicsinrecovery.github.io/calendar/ics/pir-pir-ann-arbor-mi-in-person-3rd-friday-78b24f.ics",
+      "ticketing_url": null,
+      "next": [
+        {
+          "start": "2027-01-15T23:30:00Z",
+          "end": "2027-01-16T00:30:00Z"
+        },
+        {
+          "start": "2027-02-19T23:30:00Z",
+          "end": "2027-02-20T00:30:00Z"
+        },
+        {
+          "start": "2027-03-19T22:30:00Z",
+          "end": "2027-03-19T23:30:00Z"
+        },
+        {
+          "start": "2027-04-16T22:30:00Z",
+          "end": "2027-04-16T23:30:00Z"
+        },
+        {
+          "start": "2027-05-21T22:30:00Z",
+          "end": "2027-05-21T23:30:00Z"
+        },
+        {
+          "start": "2027-06-18T22:30:00Z",
+          "end": "2027-06-18T23:30:00Z"
+        }
+      ]
+    },
+    {
+      "uid": "pir-gsr-servicemeeting-3rd-saturday-of-the-month-a7691d",
+      "title": "👷 GSR ServiceMeeting - 3rd Saturday of the month",
+      "summary": "A PIR® service meeting. How to take part is on PIR's service calendar page.",
+      "start": "2023-08-19T09:00:00",
+      "end": "2023-08-19T10:00:00",
+      "all_day": false,
+      "timezone": "America/Los_Angeles",
+      "repeat": "FREQ=MONTHLY;BYDAY=3SA",
+      "where": "online",
+      "online": true,
+      "status": "confirmed",
+      "url": "https://psychedelicsinrecovery.github.io/calendar/e/pir-gsr-servicemeeting-3rd-saturday-of-the-month-a7691d/",
+      "ics": "https://psychedelicsinrecovery.github.io/calendar/ics/pir-gsr-servicemeeting-3rd-saturday-of-the-month-a7691d.ics",
+      "ticketing_url": null,
+      "next": [
+        {
+          "start": "2027-01-16T17:00:00Z",
+          "end": "2027-01-16T18:00:00Z"
+        },
+        {
+          "start": "2027-02-20T17:00:00Z",
+          "end": "2027-02-20T18:00:00Z"
+        },
+        {
+          "start": "2027-03-20T16:00:00Z",
+          "end": "2027-03-20T17:00:00Z"
+        },
+        {
+          "start": "2027-04-17T16:00:00Z",
+          "end": "2027-04-17T17:00:00Z"
+        },
+        {
+          "start": "2027-05-15T16:00:00Z",
+          "end": "2027-05-15T17:00:00Z"
+        },
+        {
+          "start": "2027-06-19T16:00:00Z",
+          "end": "2027-06-19T17:00:00Z"
+        }
+      ]
+    },
+    {
+      "uid": "pir-fellowship-of-the-spirit-surprise-speaker-meetin-45cb3f",
+      "title": "🧏🏽‍♂️ Fellowship of the Spirit - Surprise Speaker Meeting!",
+      "summary": "7pm PST / 10pm EST - Last Friday every month",
+      "start": "2026-04-24T19:00:00",
+      "end": "2026-04-24T20:30:00",
+      "all_day": false,
+      "timezone": "America/Los_Angeles",
+      "repeat": "FREQ=MONTHLY;BYDAY=-1FR",
+      "where": "online",
+      "online": true,
+      "status": "confirmed",
+      "url": "https://psychedelicsinrecovery.github.io/calendar/e/pir-fellowship-of-the-spirit-surprise-speaker-meetin-45cb3f/",
+      "ics": "https://psychedelicsinrecovery.github.io/calendar/ics/pir-fellowship-of-the-spirit-surprise-speaker-meetin-45cb3f.ics",
+      "ticketing_url": null,
+      "next": [
+        {
+          "start": "2027-01-30T03:00:00Z",
+          "end": "2027-01-30T04:30:00Z"
+        },
+        {
+          "start": "2027-02-27T03:00:00Z",
+          "end": "2027-02-27T04:30:00Z"
+        },
+        {
+          "start": "2027-03-27T02:00:00Z",
+          "end": "2027-03-27T03:30:00Z"
+        },
+        {
+          "start": "2027-05-01T02:00:00Z",
+          "end": "2027-05-01T03:30:00Z"
+        },
+        {
+          "start": "2027-05-29T02:00:00Z",
+          "end": "2027-05-29T03:30:00Z"
+        },
+        {
+          "start": "2027-06-26T02:00:00Z",
+          "end": "2027-06-26T03:30:00Z"
         }
       ]
     }

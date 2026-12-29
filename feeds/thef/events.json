@@ -1,0 +1,15 @@
+{
+  "version": "1.0",
+  "generated": "2026-12-28T16:28:05Z",
+  "calendar": {
+    "name": "The Holy Earth Foundation Calendar",
+    "home": "The Holy Earth Foundation",
+    "url": "https://theholyearthfoundation.github.io/calendar/",
+    "timezone": "America/New_York",
+    "ics": "https://theholyearthfoundation.github.io/calendar/calendar.ics",
+    "rss": "https://theholyearthfoundation.github.io/calendar/feeds/rss.xml",
+    "json": "https://theholyearthfoundation.github.io/calendar/feeds/events.json",
+    "description": "The Holy Earth Foundation on GitHub keeps this calendar: anything its own pages publish is listed here, in your own time zone, ready for Google Calendar or any other app."
+  },
+  "events": []
+}
