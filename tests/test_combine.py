@@ -79,8 +79,13 @@ class Combine(unittest.TestCase):
                 finally:
                     combine.ROOT = saved
                 self.assertFalse(os.path.exists(os.path.join(d, "dist")))
-        with self.assertRaisesRegex(SystemExit, "private lane's event"):
-            combine.refuse_private({"name": "A home"}, {"events": [{"uid": "private-x"}]})
+        fine = {"uid": "open-gathering", "title": "Open to all"}
+        combine.refuse_private({"name": "A home"}, {"version": "1.0", "events": [fine]})
+        for feed in ({"events": [fine, {"uid": "private-x"}]}, {"events": [fine | {"visibility": "private"}]},
+                     {"events": [fine | {"member_join_url": "https://example.org/way-in"}]},
+                     {"events": [fine | {"public_uid": "open-gathering"}]}, {"lane": "private", "events": [fine]}):
+            with self.subTest(feed=feed), self.assertRaisesRegex(SystemExit, "private lane's event"):
+                combine.refuse_private({"name": "A home"}, feed)
 
     def test_google_link_keeps_the_rule_and_zone(self):
         e = {"all_day": False, "start": "2026-12-23T10:30:00", "end": "2026-12-23T12:00:00", "title": "A gathering",

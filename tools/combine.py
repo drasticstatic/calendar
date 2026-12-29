@@ -63,7 +63,11 @@ def snapshot_path(slug: str) -> str:
 
 def refuse_private(h: dict, doc: dict | None) -> None:
     """A home's public feed never holds a private lane's event; if one does, nothing is built or kept."""
-    if any(str(e.get("uid", "")).startswith(calgen.PRIVATE_UID) for e in (doc or {}).get("events", [])):
+    def marked(d: dict) -> bool:  # any one of the lane's marks is enough: its uid, its words as fields, its lane
+        return (str(d.get("uid", "")).startswith(calgen.PRIVATE_UID) or str(d.get("lane", "")).lower() == "private"
+                or any(d.get(k) for k in calgen.PRIVATE_SCHEMA))
+    doc = doc or {}
+    if marked(doc) or any(marked(e) for e in doc.get("events", [])):
         raise SystemExit(f"{h['name']}: its feed holds a private lane's event. Nothing was written. Tell the home's keeper "
                          "(PRIVATE-LANE.md in calendar-template, \"If something slipped\")")
 
