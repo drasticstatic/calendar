@@ -101,13 +101,16 @@ note = "Set up by a friend, not by TMade Alex, whose own pages are the real ones
 light = { ground = "#e6fafa", ink = "#0c1719", mark = "#249094" }
 dark = { ground = "#0c1719", ink = "#e6fafa", mark = "#34d4d8" }
 
-# These two calendars' own looks are still being made: the plain stub until then.
 [[home]]
 slug = "findyourfeathers"
 name = "Find Your Feathers"
 calendar = "https://findyourfeathers.github.io/calendar/"
 note = "A calendar kept ready on GitHub."
+[home.look]  # its porch's plum, and the placeholder feather from its own address (Heather may replace it)
+light = { ground = "#fcfafd", ink = "#0b060e", mark = "#6d517d" }
+dark = { ground = "#170f1c", ink = "#f5eff8", mark = "#cfb0e0" }
 
+# This calendar's own look is still being made: the plain stub until then.
 [[home]]
 slug = "rhebekahstar"
 name = "RhebekahStar"
