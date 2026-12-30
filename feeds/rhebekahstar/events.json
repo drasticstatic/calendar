@@ -1,0 +1,15 @@
+{
+  "version": "1.0",
+  "generated": "2026-12-28T16:56:43Z",
+  "calendar": {
+    "name": "RhebekahStar Calendar",
+    "home": "RhebekahStar",
+    "url": "https://rhebekahstar.github.io/calendar/",
+    "timezone": "America/New_York",
+    "ics": "https://rhebekahstar.github.io/calendar/calendar.ics",
+    "rss": "https://rhebekahstar.github.io/calendar/feeds/rss.xml",
+    "json": "https://rhebekahstar.github.io/calendar/feeds/events.json",
+    "description": "RhebekahStar on GitHub keeps this calendar: anything its own pages publish is listed here, in your own time zone, ready for Google Calendar or any other app."
+  },
+  "events": []
+}

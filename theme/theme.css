@@ -64,3 +64,38 @@
 .cal-nav a { display: inline-flex; align-items: center; min-height: 2.75rem; color: var(--foreground); text-decoration: none; font-size: 0.95rem; }
 .cal-nav a:hover { color: var(--accent); text-decoration: underline; }
 .cal-nav a[aria-current="page"] { color: var(--accent); text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 0.35em; }
+
+/* Each home in its own look (Dec 29, 2026). An entry is a ticket: its stub, where the time stands, is the home's own
+   ground, ink and mark (theme/homes.css, written from homes.toml); the rest of the ticket is this page's, so every
+   gathering reads the same way. The same mark stands on the home's button, on its card and in the month. A home with
+   no look of its own yet keeps the plain stub and an open ring. Nothing moves. */
+[data-home] { --home-ground: var(--surface-muted); --home-ink: var(--foreground); --home-mark: var(--muted); }
+.cal-mark { display: inline-block; flex: none; width: 1.75rem; height: 1.75rem; }
+.cal-mark, .cal-chip[data-home]::after { border: 2px solid var(--home-mark); border-radius: 50%; }
+
+.cal-body .cal-item { grid-template-columns: 11.75rem 1fr; gap: 0; padding: 0; overflow: hidden; }
+.cal-body .cal-when { padding: 0.85rem 0.9rem; gap: 0.3rem; box-shadow: inset -1px 0 0 var(--border); background: var(--home-ground); color: var(--home-ink); }
+.cal-body .cal-item .cal-time, .cal-body .cal-item .cal-own { color: var(--home-ink); }
+.cal-body .cal-item .cal-time { font-size: 0.97rem; }
+.cal-body .cal-what { padding: 0.8rem 1rem; min-width: 0; }
+.cal-body .cal-where { color: var(--foreground); }
+.cal-body .cal-meta { display: none; }  /* here a tag is only the home's key, and its name already stands above */
+
+/* The homes' buttons are the legend: the stub before the name, the mark standing on it. */
+.cal-body .cal-tags .cal-chip[data-home] { position: relative; padding-left: 3.15rem; }
+.cal-tags .cal-chip[data-home]::before { content: ""; position: absolute; inset: 0 auto 0 0; width: 2.55rem; border-radius: 999px 0 0 999px; background: var(--home-ground); }
+.cal-tags .cal-chip[data-home]::after { content: ""; position: absolute; left: 0.8rem; top: 50%; width: 1.25rem; height: 1.25rem; margin-top: -0.625rem; }
+
+/* The homes' cards. */
+.cal-body .cal-neighbour { position: relative; align-content: start; padding: 0.8rem 1rem 0.8rem 4.25rem; overflow: hidden; }
+.cal-body .cal-neighbour::before { content: ""; position: absolute; inset: 0 auto 0 0; width: 3.25rem; background: var(--home-ground); }
+.cal-body .cal-neighbour .cal-mark { position: absolute; left: 0.75rem; top: 0.8rem; }
+
+/* The month: a gathering wears its home's ground and ink. */
+.cal-body .cal-cell-list li[data-home] { background: var(--home-ground); color: var(--home-ink); border-left: 3px solid var(--home-mark); }
+
+@media (max-width: 40rem) {
+  .cal-body .cal-item { grid-template-columns: 1fr; }
+  .cal-body .cal-when { align-items: center; padding: 0.45rem 0.8rem; }
+  .cal-body .cal-when .cal-mark { width: 1.4rem; height: 1.4rem; }
+}

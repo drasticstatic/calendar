@@ -104,8 +104,9 @@
 
   function item(o) {
     var e = events[o.u];
-    var li = el("li", { "class": "cal-item", "data-uid": e.uid });
+    var li = el("li", { "class": "cal-item", "data-uid": e.uid, "data-home": e.slug });
     var when = el("div", { "class": "cal-when" });
+    if (e.slug) when.appendChild(el("span", { "class": "cal-mark", "aria-hidden": "true" }));
     if (e.allDay) {
       when.appendChild(el("span", { "class": "cal-time" }, W.all_day));
     } else {
@@ -155,13 +156,13 @@
       ul.appendChild(item(o));
     });
     list.textContent = "";
-    if (!shown.length) list.appendChild(el("p", { "class": "cal-empty" }, terms.length ? noMatch() : W.nothing));
+    if (!shown.length) list.appendChild(el("p", { "class": "cal-empty" }, terms.length ? noMatch() : nothing()));
     list.appendChild(frag);
     localise(list);
     var later = occ.some(function (o) { return o.s >= until && matches(o); });
     more.hidden = !later;
     if (!report(shown.length, "in the next " + days + " days"))
-      say(shown.length + (shown.length === 1 ? " gathering" : " gatherings") + " in the next " + state.days + " days" + (state.tag ? ", tagged " + state.tag : "") + ".");
+      say(shown.length + (shown.length === 1 ? " gathering" : " gatherings") + " in the next " + state.days + " days" + filed() + ".");
   }
 
   function renderMonth() {
@@ -204,7 +205,7 @@
       cell.appendChild(b);
       if (os.length) {
         var t = el("ul", { "class": "cal-cell-list", "aria-hidden": "true" });
-        os.slice(0, 3).forEach(function (o) { t.appendChild(el("li", null, events[o.u].title)); });
+        os.slice(0, 3).forEach(function (o) { t.appendChild(el("li", { "data-home": events[o.u].slug }, events[o.u].title)); });
         if (os.length > 3) t.appendChild(el("li", { "class": "cal-cell-more" }, "+" + (os.length - 3)));
         cell.appendChild(t);
         cell.appendChild(el("span", { "class": "cal-dots", "aria-hidden": "true" }, os.length > 9 ? "9+" : String(os.length)));
@@ -224,13 +225,13 @@
       byDay[pick].forEach(function (o) { ul.appendChild(item(o)); });
       detail.appendChild(ul);
     } else {
-      detail.appendChild(el("p", { "class": "cal-empty" }, terms.length ? noMatch() : W.nothing));
+      detail.appendChild(el("p", { "class": "cal-empty" }, terms.length ? noMatch() : nothing()));
     }
     month.appendChild(detail);
     localise(detail);
     more.hidden = true;
     if (!report(total, "in " + fmtMonth.format(first)))
-      say(total + (total === 1 ? " gathering" : " gatherings") + " in " + fmtMonth.format(first) + (state.tag ? ", tagged " + state.tag : "") + ".");
+      say(total + (total === 1 ? " gathering" : " gatherings") + " in " + fmtMonth.format(first) + filed() + ".");
   }
 
   /* While searching, the line under the field says how many gatherings match, and the status line stays quiet, so a
@@ -240,6 +241,9 @@
     var b = document.querySelector('.cal-tags button[aria-pressed="true"]');
     return b ? b.textContent : state.tag;
   }
+  /* In the view that gathers every home, a filter is a home, said by its name; in a home's own calendar it is a tag. */
+  function filed() { return !state.tag ? "" : data.homes ? ", from " + tagLabel() : ", tagged " + state.tag; }
+  function nothing() { return state.tag && data.homes ? "Nothing from " + tagLabel() + " in these days. Its own calendar is linked below." : W.nothing; }
   function noMatch() { return "Nothing matches \u201c" + state.q + "\u201d" + (state.tag ? " under " + tagLabel() : "") + ". Try fewer words, or clear the search."; }
   function report(dates, span) {
     clearTimeout(findTimer);

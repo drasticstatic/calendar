@@ -1,0 +1,15 @@
+{
+  "version": "1.0",
+  "generated": "2026-12-28T16:29:55Z",
+  "calendar": {
+    "name": "Taylor'd Wraps Calendar",
+    "home": "Taylor'd Wraps",
+    "url": "https://taylordwraps.github.io/calendar/",
+    "timezone": "America/New_York",
+    "ics": "https://taylordwraps.github.io/calendar/calendar.ics",
+    "rss": "https://taylordwraps.github.io/calendar/feeds/rss.xml",
+    "json": "https://taylordwraps.github.io/calendar/feeds/events.json",
+    "description": "A calendar for Taylor'd Wraps: anything the shop's own pages publish is listed here, in your own time zone, ready for Google Calendar or any other app."
+  },
+  "events": []
+}

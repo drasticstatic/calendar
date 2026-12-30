@@ -1,0 +1,15 @@
+{
+  "version": "1.0",
+  "generated": "2026-12-28T16:44:00Z",
+  "calendar": {
+    "name": "TMade Alex Calendar",
+    "home": "TMade Alex",
+    "url": "https://tmadealex.github.io/calendar/",
+    "timezone": "America/New_York",
+    "ics": "https://tmadealex.github.io/calendar/calendar.ics",
+    "rss": "https://tmadealex.github.io/calendar/feeds/rss.xml",
+    "json": "https://tmadealex.github.io/calendar/feeds/events.json",
+    "description": "A calendar for TMade Alex: anything TMade Alex's own pages publish is listed here, in your own time zone, ready for Google Calendar or any other app."
+  },
+  "events": []
+}

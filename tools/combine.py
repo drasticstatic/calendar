@@ -31,6 +31,7 @@ import calgen  # noqa: E402
 import page  # noqa: E402
 
 ESC = page.ESC
+MARK = '<span class="cal-mark" aria-hidden="true"></span>'  # drawn by theme/homes.css; the home's name is always beside it in words
 UTC = dt.timezone.utc
 
 
@@ -45,7 +46,40 @@ def homes() -> list[dict]:
         also = h.get("also_when_titled", [])
         if not (isinstance(also, list) and all(isinstance(w, str) and w.strip() for w in also)):
             raise SystemExit("homes.toml: also_when_titled is a list of words, e.g. [\"Psanctuary\"]")
+        look = h.get("look")
+        if look is not None:
+            if not all(re.fullmatch(r"#[0-9a-f]{6}", str(look.get(side, {}).get(k, ""))) for side in ("light", "dark")
+                       for k in ("ground", "ink", "mark")):
+                raise SystemExit(f"homes.toml: {h['slug']}'s look needs ground, ink and mark, as #rrggbb, in light and in dark")
+            if not os.path.isfile(os.path.join(ROOT, "theme", "marks", h["slug"] + ".svg")):
+                raise SystemExit(f"homes.toml: {h['slug']} has a look but no theme/marks/{h['slug']}.svg")
     return hs
+
+
+def label(h: dict) -> str:
+    """The home's name as this page says it: a home its person did not ask for is always called unofficial."""
+    return h["name"] + (" (unofficial)" if h.get("unofficial") else "")
+
+
+def looks_css(hs: list[dict]) -> str:
+    """theme/homes.css: each home's stub, from homes.toml. theme/theme.css says where the four names are used."""
+    dressed = [h for h in hs if h.get("look")]
+
+    def tones(side: str, root: str) -> str:
+        return "".join(f'{root}[data-home="{h["slug"]}"] {{ --home-ground: {h["look"][side]["ground"]}; '
+                       f'--home-ink: {h["look"][side]["ink"]}; --home-mark: {h["look"][side]["mark"]}; }}\n' for h in dressed)
+
+    def mark(h: dict) -> str:
+        url = f'url("marks/{h["slug"]}.svg") center / contain no-repeat'
+        where = f'[data-home="{h["slug"]}"] .cal-mark, .cal-chip[data-home="{h["slug"]}"]::after'
+        if h["look"].get("as_drawn"):
+            return f'{where} {{ background: {url}; border: 0; }}\n'
+        return (f'{where} {{ background: var(--home-mark); border: 0; border-radius: 0; '
+                f'-webkit-mask: {url}; mask: {url}; }}\n')
+    return ("/* Written by tools/combine.py from homes.toml: change it there. */\n" + tones("dark", "")
+            + tones("light", ':root[data-theme="light"] ')
+            + "@media (prefers-color-scheme: light) {\n" + tones("light", ":root:not([data-theme]) ") + "}\n"
+            + "".join(mark(h) for h in dressed))
 
 
 def fetch(url: str) -> dict:
@@ -63,7 +97,11 @@ def snapshot_path(slug: str) -> str:
 
 def refuse_private(h: dict, doc: dict | None) -> None:
     """A home's public feed never holds a private lane's event; if one does, nothing is built or kept."""
-    if any(str(e.get("uid", "")).startswith(calgen.PRIVATE_UID) for e in (doc or {}).get("events", [])):
+    def marked(d: dict) -> bool:  # any one of the lane's marks is enough: its uid, its words as fields, its lane
+        return (str(d.get("uid", "")).startswith(calgen.PRIVATE_UID) or str(d.get("lane", "")).lower() == "private"
+                or any(d.get(k) for k in calgen.PRIVATE_SCHEMA))
+    doc = doc or {}
+    if marked(doc) or any(marked(e) for e in doc.get("events", [])):
         raise SystemExit(f"{h['name']}: its feed holds a private lane's event. Nothing was written. Tell the home's keeper "
                          "(PRIVATE-LANE.md in calendar-template, \"If something slipped\")")
 
@@ -112,7 +150,7 @@ def build(out: str, offline: bool, today: dt.date | None) -> int:
     for h in hs:
         doc, state = read_home(h, offline)
         refuse_private(h, doc)
-        states.append({"slug": h["slug"], "name": h["name"], "calendar": h["calendar"], "state": state})
+        states.append({"slug": h["slug"], "name": label(h), "calendar": h["calendar"], "state": state})
         n = 0
         for e in (doc or {}).get("events", []):
             if e.get("status") == "cancelled":
@@ -121,7 +159,7 @@ def build(out: str, offline: bool, today: dt.date | None) -> int:
             events.append({"uid": uid, "title": e["title"], "tz": e["timezone"], "allDay": e["all_day"],
                            "where": words["online"] if e.get("online") else e["where"], "summary": e["summary"],
                            "tags": [h["slug"]], "status": e["status"], "ticket": e.get("ticketing_url"),
-                           "google": google_link(e), "url": e["url"], "ics": e["ics"], "home": h["name"]})
+                           "google": google_link(e), "url": e["url"], "ics": e["ics"], "home": label(h), "slug": h["slug"]})
             for o in e.get("next", []):
                 s = dt.datetime.strptime(o["start"], "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=UTC)
                 en = dt.datetime.strptime(o["end"], "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=UTC)
@@ -132,7 +170,9 @@ def build(out: str, offline: bool, today: dt.date | None) -> int:
                 n += 1
         state_line = {"live": "Read today.", "unreachable": "Could not be read today; open its own calendar."}.get(
             state, f"Could not be read today; shown {state} (the last copy kept here).")
-        cards.append(f'<li><a class="cal-neighbour" href="{ESC(h["calendar"])}"><strong>{ESC(h["name"])}</strong>'
+        if doc is not None and not n:
+            state_line += " No gathering is listed yet."
+        cards.append(f'<li><a class="cal-neighbour" data-home="{ESC(h["slug"])}" href="{ESC(h["calendar"])}">{MARK}<strong>{ESC(label(h))}</strong>'
                      f'<span>{ESC(h.get("note", ""))}</span><span class="cal-home-state">{ESC(state_line)}</span></a></li>')
     occ.sort(key=lambda o: (o["s"], o["u"]))
     # A home's tab may also show the gatherings other homes list for it (homes.toml: also_when_titled): the gathering
@@ -163,16 +203,16 @@ def build(out: str, offline: bool, today: dt.date | None) -> int:
             when = (f'<span class="cal-time">{ESC(words["all_day"])}</span>' if e["allDay"] else
                     f'<time class="cal-time" datetime="{s.astimezone(UTC):%Y-%m-%dT%H:%M:%SZ}" data-ms="{o["s"]}" data-end="{o["e"]}" '
                     f'data-tz="{ESC(e["tz"])}">{s:%H:%M}–{en:%H:%M}</time><span class="cal-own">{ESC(calgen.city(e["tz"]))}</span>')
-            items.append(f'<li class="cal-item"><div class="cal-when">{when}</div><div class="cal-what">'
+            items.append(f'<li class="cal-item" data-home="{ESC(e["slug"])}"><div class="cal-when">{MARK}{when}</div><div class="cal-what">'
                          f'<h4 class="cal-title"><a href="{ESC(e["url"])}">{ESC(e["title"])}</a></h4>'
                          f'<p class="cal-where">{ESC(e["home"])} · {ESC(e["where"])}</p><p class="cal-sum">{ESC(e["summary"])}</p>'
                          f'<p class="cal-acts"><a href="{ESC(e["google"])}" rel="noopener">{ESC(words["google"])}</a> '
                          f'<a href="{ESC(e["ics"])}">{ESC(words["add"])}</a></p></div></li>')
         blocks.append(f'<h3 class="cal-day">{page.DAYS[day.weekday()]} {day.day} {day:%B}</h3><ul class="cal-items">{"".join(items)}</ul>')
     list_html = "".join(blocks) or f'<p class="cal-empty">{ESC(words["nothing"])}</p>'
-    chips = "".join(f'<button type="button" class="cal-chip" aria-pressed="false" data-tag="{ESC(h["slug"])}">{ESC(h["name"])}</button>'
+    chips = "".join(f'<button type="button" class="cal-chip" aria-pressed="false" data-home="{ESC(h["slug"])}" data-tag="{ESC(h["slug"])}">{ESC(h["name"])}</button>'
                     for h in states)
-    data = {"events": events, "occ": occ, "prefix": cfg["storage_prefix"], "zone": cfg["default_timezone"],
+    data = {"homes": True, "events": events, "occ": occ, "prefix": cfg["storage_prefix"], "zone": cfg["default_timezone"],
             "words": {k: words[k] for k in ("online", "all_day", "add", "google", "tickets", "nothing", "show_more")},
             "built": int(now.timestamp() * 1000)}
     data_json = json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
@@ -231,6 +271,11 @@ def build(out: str, offline: bool, today: dt.date | None) -> int:
     for f in os.listdir(os.path.join(ROOT, "theme")):
         if f.endswith(".css"):
             shutil.copyfile(os.path.join(ROOT, "theme", f), os.path.join(out, "theme", f))
+    calgen.write(os.path.join(out, "theme", "homes.css"), looks_css(hs))
+    os.makedirs(os.path.join(out, "theme", "marks"), exist_ok=True)
+    for h in hs:
+        if h.get("look"):
+            shutil.copyfile(os.path.join(ROOT, "theme", "marks", h["slug"] + ".svg"), os.path.join(out, "theme", "marks", h["slug"] + ".svg"))
     print(f"built {len(events)} events from {len(states)} homes ({', '.join(s['name'] + ': ' + s['state'] for s in states)}), "
           f"{len(occ)} dates, into {os.path.relpath(out, ROOT)}/")
     return 0
